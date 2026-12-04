@@ -1,0 +1,871 @@
+ID,Local_ID,Language_ID,Parameter_ID,Value,Form,Segments,Comment,Source,Cognacy,Loan,Graphemes,Profile,gloss_in_source
+AKKADIAN-1-1,,AKKADIAN,1,anaku,anaku,ɐ n ɐ k u,,212,,false,^ a n a k u $,default,I
+AKKADIAN-2-1,,AKKADIAN,2,ata,ata,ɐ t ɐ,,212,,false,^ a t a $,default,you
+AKKADIAN-2-2,,AKKADIAN,2,ati,ati,ɐ t i,,212,,false,^ a t i $,default,you
+AKKADIAN-3-1,,AKKADIAN,3,ninu,ninu,n i n u,,212,,false,^ n i n u $,default,we
+AKKADIAN-11-1,,AKKADIAN,11,iSten,iSten,i ʃ t e n,,212,,false,^ i S t e n $,default,one
+AKKADIAN-11-2,,AKKADIAN,11,iStet,iStet,i ʃ t e t,,212,,false,^ i S t e t $,default,one
+AKKADIAN-12-1,,AKKADIAN,12,Sina,Sina,ʃ i n ɐ,,212,,false,^ S i n a $,default,two
+AKKADIAN-12-2,,AKKADIAN,12,Sita,Sita,ʃ i t ɐ,,212,,false,^ S i t a $,default,two
+AKKADIAN-18-1,,AKKADIAN,18,awilu,awilu,ɐ w i l u,,212,,false,^ a w i l u $,default,person
+AKKADIAN-19-1,,AKKADIAN,19,nunu,nunu,n u n u,,212,,false,^ n u n u $,default,fish
+AKKADIAN-21-1,,AKKADIAN,21,kalbu,kalbu,k ɐ l b u,,212,,false,^ k a l b u $,default,dog
+AKKADIAN-22-1,,AKKADIAN,22,uplu,uplu,u p l u,,212,,false,^ u p l u $,default,louse
+AKKADIAN-23-1,,AKKADIAN,23,isX~u,isX~u,i sˠ u,,212,,false,^ i sX~ u $,default,tree
+AKKADIAN-28-1,,AKKADIAN,28,gildu,gildu,g i l d u,,212,,false,^ g i l d u $,default,skin
+AKKADIAN-30-1,,AKKADIAN,30,damu,damu,d ɐ m u,,212,,false,^ d a m u $,default,blood
+AKKADIAN-31-1,,AKKADIAN,31,esX~emtu,esX~emtu,e sˠ e m t u,,212,,false,^ e sX~ e m t u $,default,bone
+AKKADIAN-34-1,,AKKADIAN,34,kX~arnu,kX~arnu,kˠ ɐ r n u,,212,,false,^ kX~ a r n u $,default,horn
+AKKADIAN-34-2,,AKKADIAN,34,qarnu,qarnu,q ɐ r n u,,212,,false,^ q a r n u $,default,horn
+AKKADIAN-39-1,,AKKADIAN,39,uznu,uznu,u z n u,,212,,false,^ u z n u $,default,ear
+AKKADIAN-40-1,,AKKADIAN,40,inu,inu,i n u,,212,,false,^ i n u $,default,eye
+AKKADIAN-41-1,,AKKADIAN,41,apu,apu,ɐ p u,,212,,false,^ a p u $,default,nose
+AKKADIAN-43-1,,AKKADIAN,43,Sinu,Sinu,ʃ i n u,,212,,false,^ S i n u $,default,tooth
+AKKADIAN-44-1,,AKKADIAN,44,liSanu,liSanu,l i ʃ ɐ n u,,212,,false,^ l i S a n u $,default,tongue
+AKKADIAN-47-1,,AKKADIAN,47,birku,birku,b i r k u,,212,,false,^ b i r k u $,default,knee
+AKKADIAN-48-1,,AKKADIAN,48,kX~atu,kX~atu,kˠ ɐ t u,,212,,false,^ kX~ a t u $,default,hand
+AKKADIAN-48-2,,AKKADIAN,48,qatu,qatu,q ɐ t u,,212,,false,^ q a t u $,default,hand
+AKKADIAN-51-1,,AKKADIAN,51,irtu,irtu,i r t u,,212,,false,^ i r t u $,default,breast
+AKKADIAN-53-1,,AKKADIAN,53,kabatu,kabatu,k ɐ b ɐ t u,,212,,false,^ k a b a t u $,default,liver
+AKKADIAN-54-1,,AKKADIAN,54,Satu,Satu,ʃ ɐ t u,,212,,false,^ S a t u $,default,drink
+AKKADIAN-57-1,,AKKADIAN,57,amaru,amaru,ɐ m ɐ r u,,212,,false,^ a m a r u $,default,see
+AKKADIAN-58-1,,AKKADIAN,58,Semu,Semu,ʃ e m u,,212,,false,^ S e m u $,default,hear
+AKKADIAN-61-1,,AKKADIAN,61,matu,matu,m ɐ t u,,212,,false,^ m a t u $,default,die
+AKKADIAN-66-1,,AKKADIAN,66,tX~eXu,tX~eXu,t χ e χ u,,212,,false,^ tX~ e X u $,default,come
+AKKADIAN-72-1,,AKKADIAN,72,SamSu,SamSu,ʃ ɐ m ʃ u,,212,,false,^ S a m S u $,default,sun
+AKKADIAN-74-1,,AKKADIAN,74,kakabu,kakabu,k ɐ k ɐ b u,,212,,false,^ k a k a b u $,default,star
+AKKADIAN-75-1,,AKKADIAN,75,mu,mu,m u,,212,,false,^ m u $,default,water
+AKKADIAN-77-1,,AKKADIAN,77,abnu,abnu,ɐ b n u,,212,,false,^ a b n u $,default,stone
+AKKADIAN-82-1,,AKKADIAN,82,iSatu,iSatu,i ʃ ɐ t u,,212,,false,^ i S a t u $,default,fire
+AKKADIAN-85-1,,AKKADIAN,85,Xulu,Xulu,χ u l u,,212,,false,^ X u l u $,default,path
+AKKADIAN-86-1,,AKKADIAN,86,Sadu,Sadu,ʃ ɐ d u,,212,,false,^ S a d u $,default,mountain
+AKKADIAN-92-1,,AKKADIAN,92,muSu,muSu,m u ʃ u,,212,,false,^ m u S u $,default,night
+AKKADIAN-95-1,,AKKADIAN,95,malu,malu,m ɐ l u,,212,,false,^ m a l u $,default,full
+AKKADIAN-96-1,,AKKADIAN,96,eSu,eSu,e ʃ u,,212,,false,^ e S u $,default,new
+AKKADIAN-100-1,,AKKADIAN,100,Sumu,Sumu,ʃ u m u,,212,,false,^ S u m u $,default,name
+AMHARIC-1-1,,AMHARIC,1,3ne,3ne,ə n e,,317,,false,^ 3 n e $,default,I
+AMHARIC-2-1,,AMHARIC,2,ant~3,ant~3,ɐ ⁿt ə,,317,,false,^ a nt~ 3 $,default,you
+AMHARIC-2-2,,AMHARIC,2,anCi,anCi,ɐ n tʃ i,,317,,false,^ a n C i $,default,you
+AMHARIC-3-1,,AMHARIC,3,a5a,a5a,ɐ ɲ ɐ,,317,,false,^ a 5 a $,default,we
+AMHARIC-4-1,,AMHARIC,4,y3h,y3h,j ə h,,317,,false,^ y 3 h $,default,this
+AMHARIC-4-2,,AMHARIC,4,y3h3C,y3h3C,j ə h ə tʃ,,317,,false,^ y 3 h 3 C $,default,this
+AMHARIC-5-1,,AMHARIC,5,ya,ya,j ɐ,,317,,false,^ y a $,default,that
+AMHARIC-5-2,,AMHARIC,5,yaC,yaC,j ɐ tʃ,,317,,false,^ y a C $,default,that
+AMHARIC-6-1,,AMHARIC,6,man,man,m ɐ n,,317,,false,^ m a n $,default,who
+AMHARIC-6-2,,AMHARIC,6,3n3man,3n3man,ə n ə m ɐ n,,317,,false,^ 3 n 3 m a n $,default,who
+AMHARIC-7-1,,AMHARIC,7,m3nd~3r,m3nd~3r,m ə ⁿd ə r,,317,,false,^ m 3 nd~ 3 r $,default,what
+AMHARIC-7-2,,AMHARIC,7,m3nd~3n,m3nd~3n,m ə ⁿd ə n,,317,,false,^ m 3 nd~ 3 n $,default,what
+AMHARIC-8-1,,AMHARIC,8,y3l3m,y3l3m,j ə l ə m,,317,,false,^ y 3 l 3 m $,default,not
+AMHARIC-9-1,,AMHARIC,9,hulu,hulu,h u l u,,317,,false,^ h u l u $,default,all
+AMHARIC-10-1,,AMHARIC,10,b3zu,b3zu,b ə z u,,317,,false,^ b 3 z u $,default,many
+AMHARIC-10-2,,AMHARIC,10,ayale,ayale,ɐ j ɐ l e,,317,,false,^ a y a l e $,default,many
+AMHARIC-11-1,,AMHARIC,11,and~,and~,ɐ ⁿd,,317,,false,^ a nd~ $,default,one
+AMHARIC-12-1,,AMHARIC,12,hul3t,hul3t,h u l ə t,,317,,false,^ h u l 3 t $,default,two
+AMHARIC-13-1,,AMHARIC,13,"t3l3k""","t3l3k""",t ə l ə kʼ,,317,,false,"^ t 3 l 3 k"" $",default,big
+AMHARIC-13-2,,AMHARIC,13,"talak""","talak""",t ɐ l ɐ kʼ,,317,,false,"^ t a l a k"" $",default,big
+AMHARIC-14-1,,AMHARIC,14,r3jim,r3jim,r ə dʒ i m,,317,,false,^ r 3 j i m $,default,long
+AMHARIC-15-1,,AMHARIC,15,t3n3S,t3n3S,t ə n ə ʃ,,317,,false,^ t 3 n 3 S $,default,small
+AMHARIC-15-2,,AMHARIC,15,tanaS,tanaS,t ɐ n ɐ ʃ,,317,,false,^ t a n a S $,default,small
+AMHARIC-16-1,,AMHARIC,16,set,set,s e t,,317,,false,^ s e t $,default,woman
+AMHARIC-17-1,,AMHARIC,17,s3w,s3w,s ə w,,317,,false,^ s 3 w $,default,man
+AMHARIC-17-2,,AMHARIC,17,w3nd~,w3nd~,w ə ⁿd,,317,,false,^ w 3 nd~ $,default,man
+AMHARIC-18-1,,AMHARIC,18,s3w,s3w,s ə w,,317,,false,^ s 3 w $,default,person
+AMHARIC-19-1,,AMHARIC,19,asa,asa,ɐ s ɐ,,317,,false,^ a s a $,default,fish
+AMHARIC-20-1,,AMHARIC,20,w3f,w3f,w ə f,,317,,false,^ w 3 f $,default,bird
+AMHARIC-21-1,,AMHARIC,21,w3Sa,w3Sa,w ə ʃ ɐ,,317,,false,^ w 3 S a $,default,dog
+AMHARIC-22-1,,AMHARIC,22,"k""3mal","k""3mal",kʼ ə m ɐ l,,317,,false,"^ k"" 3 m a l $",default,louse
+AMHARIC-23-1,,AMHARIC,23,zaf,zaf,z ɐ f,,317,,false,^ z a f $,default,tree
+AMHARIC-24-1,,AMHARIC,24,z3ra,z3ra,z ə r ɐ,,317,,false,^ z 3 r a $,default,seed
+AMHARIC-25-1,,AMHARIC,25,"k""3t""3l","k""3t""3l",kʼ ə tʼ ə l,,317,,false,"^ k"" 3 t"" 3 l $",default,leaf
+AMHARIC-26-1,,AMHARIC,26,s3r,s3r,s ə r,,317,,false,^ s 3 r $,default,root
+AMHARIC-27-1,,AMHARIC,27,"k""3fit","k""3fit",kʼ ə f i t,,317,,false,"^ k"" 3 f i t $",default,bark
+AMHARIC-28-1,,AMHARIC,28,"k""oda","k""oda",kʼ o d ɐ,,317,,false,"^ k"" o d a $",default,skin
+AMHARIC-29-1,,AMHARIC,29,s3ga,s3ga,s ə g ɐ,,317,,false,^ s 3 g a $,default,flesh
+AMHARIC-30-1,,AMHARIC,30,d3m,d3m,d ə m,,317,,false,^ d 3 m $,default,blood
+AMHARIC-31-1,,AMHARIC,31,"at""3nt","at""3nt",ɐ tʼ ə n t,,317,,false,"^ a t"" 3 n t $",default,bone
+AMHARIC-32-1,,AMHARIC,32,"k""3bat","k""3bat",kʼ ə b ɐ t,,317,,false,"^ k"" 3 b a t $",default,grease
+AMHARIC-33-1,,AMHARIC,33,"3nk""ulal","3nk""ulal",ə n kʼ u l ɐ l,,317,,false,"^ 3 n k"" u l a l $",default,egg
+AMHARIC-34-1,,AMHARIC,34,"k""3nd~","k""3nd~",kʼ ə ⁿd,,317,,false,"^ k"" 3 nd~ $",default,horn
+AMHARIC-35-1,,AMHARIC,35,j3rat,j3rat,dʒ ə r ɐ t,,317,,false,^ j 3 r a t $,default,tail
+AMHARIC-36-1,,AMHARIC,36,laba,laba,l ɐ b ɐ,,317,,false,^ l a b a $,default,feather
+AMHARIC-37-1,,AMHARIC,37,"t""3gur","t""3gur",tʼ ə g u r,,317,,false,"^ t"" 3 g u r $",default,hair
+AMHARIC-37-2,,AMHARIC,37,"s""3gur","s""3gur",sʼ ə g u r,,317,,false,"^ s"" 3 g u r $",default,hair
+AMHARIC-38-1,,AMHARIC,38,wana,wana,w ɐ n ɐ,,317,,false,^ w a n a $,default,head
+AMHARIC-39-1,,AMHARIC,39,joro,joro,dʒ o r o,,317,,false,^ j o r o $,default,ear
+AMHARIC-40-1,,AMHARIC,40,ayn,ayn,ɐ j n,,317,,false,^ a y n $,default,eye
+AMHARIC-41-1,,AMHARIC,41,"af3nC""a","af3nC""a",ɐ f ə n tʃʼ ɐ,,317,,false,"^ a f 3 n C"" a $",default,nose
+AMHARIC-42-1,,AMHARIC,42,af,af,ɐ f,,317,,false,^ a f $,default,mouth
+AMHARIC-43-1,,AMHARIC,43,"t""3rs","t""3rs",tʼ ə r s,,317,,false,"^ t"" 3 r s $",default,tooth
+AMHARIC-44-1,,AMHARIC,44,m3las,m3las,m ə l ɐ s,,317,,false,^ m 3 l a s $,default,tongue
+AMHARIC-45-1,,AMHARIC,45,"t""3f3r","t""3f3r",tʼ ə f ə r,,317,,false,"^ t"" 3 f 3 r $",default,claw
+AMHARIC-46-1,,AMHARIC,46,3g3r,3g3r,ə g ə r,,317,,false,^ 3 g 3 r $,default,foot
+AMHARIC-47-1,,AMHARIC,47,gulb3t,gulb3t,g u l b ə t,,317,,false,^ g u l b 3 t $,default,knee
+AMHARIC-48-1,,AMHARIC,48,3j,3j,ə dʒ,,317,,false,^ 3 j $,default,hand
+AMHARIC-49-1,,AMHARIC,49,hod,hod,h o d,,317,,false,^ h o d $,default,belly
+AMHARIC-50-1,,AMHARIC,50,ang~3t,ang~3t,ɐ ⁿg ə t,,317,,false,^ a ng~ 3 t $,default,neck
+AMHARIC-51-1,,AMHARIC,51,"t""ut","t""ut",tʼ u t,,317,,false,"^ t"" u t $",default,breast
+AMHARIC-52-1,,AMHARIC,52,l3b,l3b,l ə b,,317,,false,^ l 3 b $,default,heart
+AMHARIC-53-1,,AMHARIC,53,gub3t,gub3t,g u b ə t,,317,,false,^ g u b 3 t $,default,liver
+AMHARIC-54-1,,AMHARIC,54,"t""3t""a","t""3t""a",tʼ ə tʼ ɐ,,317,,false,"^ t"" 3 t"" a $",default,drink
+AMHARIC-55-1,,AMHARIC,55,b3la,b3la,b ə l ɐ,,317,,false,^ b 3 l a $,default,eat
+AMHARIC-56-1,,AMHARIC,56,n3k3s3,n3k3s3,n ə k ə s ə,,317,,false,^ n 3 k 3 s 3 $,default,bite
+AMHARIC-57-1,,AMHARIC,57,ay3,ay3,ɐ j ə,,317,,false,^ a y 3 $,default,see
+AMHARIC-58-1,,AMHARIC,58,s3ma,s3ma,s ə m ɐ,,317,,false,^ s 3 m a $,default,hear
+AMHARIC-59-1,,AMHARIC,59,"aw3k""3","aw3k""3",ɐ w ə kʼ ə,,317,,false,"^ a w 3 k"" 3 $",default,know
+AMHARIC-60-1,,AMHARIC,60,t35a,t35a,t ə ɲ ɐ,,317,,false,^ t 3 5 a $,default,sleep
+AMHARIC-61-1,,AMHARIC,61,mot3,mot3,m o t ə,,317,,false,^ m o t 3 $,default,die
+AMHARIC-61-2,,AMHARIC,61,ar3f3,ar3f3,ɐ r ə f ə,,317,,false,^ a r 3 f 3 $,default,die
+AMHARIC-62-1,,AMHARIC,62,g3d3la,g3d3la,g ə d ə l ɐ,,317,,false,^ g 3 d 3 l a $,default,kill
+AMHARIC-63-1,,AMHARIC,63,wa53,wa53,w ɐ ɲ ə,,317,,false,^ w a 5 3 $,default,swim
+AMHARIC-64-1,,AMHARIC,64,b3r3r3,b3r3r3,b ə r ə r ə,,317,,false,^ b 3 r 3 r 3 $,default,fly
+AMHARIC-65-1,,AMHARIC,65,S35a,S35a,ʃ ə ɲ ɐ,,317,,false,^ S 3 5 a $,default,walk
+AMHARIC-66-1,,AMHARIC,66,"m3t""a","m3t""a",m ə tʼ ɐ,,317,,false,"^ m 3 t"" a $",default,come
+AMHARIC-67-1,,AMHARIC,67,t3gad3m3,t3gad3m3,t ə g ɐ d ə m ə,,317,,false,^ t 3 g a d 3 m 3 $,default,lie
+AMHARIC-68-1,,AMHARIC,68,"t3k""3m3t""3","t3k""3m3t""3",t ə kʼ ə m ə tʼ ə,,317,,false,"^ t 3 k"" 3 m 3 t"" 3 $",default,sit
+AMHARIC-68-2,,AMHARIC,68,"k""uC"" al3","k""uC"" al3",kʼ u tʃʼ + ɐ l ə,,317,,false,"^ k"" u C"" + a l 3 $",default,sit
+AMHARIC-69-1,,AMHARIC,69,"ak""om3","ak""om3",ɐ kʼ o m ə,,317,,false,"^ a k"" o m 3 $",default,stand
+AMHARIC-70-1,,AMHARIC,70,"s3t""3","s3t""3",s ə tʼ ə,,317,,false,"^ s 3 t"" 3 $",default,give
+AMHARIC-71-1,,AMHARIC,71,al3,al3,ɐ l ə,,317,,false,^ a l 3 $,default,say
+AMHARIC-71-2,,AMHARIC,71,n3g3r3,n3g3r3,n ə g ə r ə,,317,,false,^ n 3 g 3 r 3 $,default,say
+AMHARIC-72-1,,AMHARIC,72,"s""3hay","s""3hay",sʼ ə h ɐ j,,317,,false,"^ s"" 3 h a y $",default,sun
+AMHARIC-73-1,,AMHARIC,73,"C""3r3k""a","C""3r3k""a",tʃʼ ə r ə kʼ ɐ,,317,,false,"^ C"" 3 r 3 k"" a $",default,moon
+AMHARIC-74-1,,AMHARIC,74,kok3b,kok3b,k o k ə b,,317,,false,^ k o k 3 b $,default,star
+AMHARIC-75-1,,AMHARIC,75,w3ha,w3ha,w ə h ɐ,,317,,false,^ w 3 h a $,default,water
+AMHARIC-76-1,,AMHARIC,76,z3nab,z3nab,z ə n ɐ b,,317,,false,^ z 3 n a b $,default,rain
+AMHARIC-77-1,,AMHARIC,77,d3ng~iya,d3ng~iya,d ə ⁿg i j ɐ,,317,,false,^ d 3 ng~ i y a $,default,stone
+AMHARIC-77-2,,AMHARIC,77,d3ng~ay,d3ng~ay,d ə ⁿg ɐ j,,317,,false,^ d 3 ng~ a y $,default,stone
+AMHARIC-78-1,,AMHARIC,78,aS3wa,aS3wa,ɐ ʃ ə w ɐ,,317,,false,^ a S 3 w a $,default,sand
+AMHARIC-79-1,,AMHARIC,79,af3r,af3r,ɐ f ə r,,317,,false,^ a f 3 r $,default,earth
+AMHARIC-79-2,,AMHARIC,79,m3ret,m3ret,m ə r e t,,317,,false,^ m 3 r e t $,default,earth
+AMHARIC-80-1,,AMHARIC,80,d3m3na,d3m3na,d ə m ə n ɐ,,317,,false,^ d 3 m 3 n a $,default,cloud
+AMHARIC-81-1,,AMHARIC,81,"t""is","t""is",tʼ i s,,317,,false,"^ t"" i s $",default,smoke
+AMHARIC-81-2,,AMHARIC,81,"C""3s","C""3s",tʃʼ ə s,,317,,false,"^ C"" 3 s $",default,smoke
+AMHARIC-82-1,,AMHARIC,82,3sat,3sat,ə s ɐ t,,317,,false,^ 3 s a t $,default,fire
+AMHARIC-83-1,,AMHARIC,83,am3d,am3d,ɐ m ə d,,317,,false,^ a m 3 d $,default,ash
+AMHARIC-84-1,,AMHARIC,84,"ak""at""3l3","ak""at""3l3",ɐ kʼ ɐ tʼ ə l ə,,317,,false,"^ a k"" a t"" 3 l 3 $",default,burn
+AMHARIC-85-1,,AMHARIC,85,m3ng~3d,m3ng~3d,m ə ⁿg ə d,,317,,false,^ m 3 ng~ 3 d $,default,path
+AMHARIC-86-1,,AMHARIC,86,t3rara,t3rara,t ə r ɐ r ɐ,,317,,false,^ t 3 r a r a $,default,mountain
+AMHARIC-86-2,,AMHARIC,86,gara,gara,g ɐ r ɐ,,317,,false,^ g a r a $,default,mountain
+AMHARIC-87-1,,AMHARIC,87,"k""3y","k""3y",kʼ ə j,,317,,false,"^ k"" 3 y $",default,red
+AMHARIC-87-2,,AMHARIC,87,"k""3la","k""3la",kʼ ə l ɐ,,317,,false,"^ k"" 3 l a $",default,red
+AMHARIC-88-1,,AMHARIC,88,ar3ngw$ade,ar3ngw$ade,ɐ r ə n g w ɐ d e,,317,,false,^ a r 3 n g w $ a d e $,default,green
+AMHARIC-89-1,,AMHARIC,89,"b3C""a","b3C""a",b ə tʃʼ ɐ,,317,,false,"^ b 3 C"" a $",default,yellow
+AMHARIC-90-1,,AMHARIC,90,"n3C""","n3C""",n ə tʃʼ,,317,,false,"^ n 3 C"" $",default,white
+AMHARIC-91-1,,AMHARIC,91,"t""3k""ur","t""3k""ur",tʼ ə kʼ u r,,317,,false,"^ t"" 3 k"" u r $",default,black
+AMHARIC-92-1,,AMHARIC,92,lelit,lelit,l e l i t,,317,,false,^ l e l i t $,default,night
+AMHARIC-93-1,,AMHARIC,93,"mak""at","mak""at",m ɐ kʼ ɐ t,,317,,false,"^ m a k"" a t $",default,hot
+AMHARIC-94-1,,AMHARIC,94,b3rd,b3rd,b ə r d,,317,,false,^ b 3 r d $,default,cold
+AMHARIC-95-1,,AMHARIC,95,mulu,mulu,m u l u,,317,,false,^ m u l u $,default,full
+AMHARIC-96-1,,AMHARIC,96,adis,adis,ɐ d i s,,317,,false,^ a d i s $,default,new
+AMHARIC-97-1,,AMHARIC,97,"t""3ru","t""3ru",tʼ ə r u,,317,,false,"^ t"" 3 r u $",default,good
+AMHARIC-97-2,,AMHARIC,97,d3hna,d3hna,d ə h n ɐ,,317,,false,^ d 3 h n a $,default,good
+AMHARIC-98-1,,AMHARIC,98,k3b,k3b,k ə b,,317,,false,^ k 3 b $,default,round
+AMHARIC-99-1,,AMHARIC,99,"d3r3k""","d3r3k""",d ə r ə kʼ,,317,,false,"^ d 3 r 3 k"" $",default,dry
+AMHARIC-100-1,,AMHARIC,100,s3m,s3m,s ə m,,317,,false,^ s 3 m $,default,name
+BIBLICAL_HEBREW-1-1,,BIBLICAL_HEBREW,1,7ani,7ani,ʔ ɐ n i,,,,false,^ 7 a n i $,default,I
+BIBLICAL_HEBREW-2-1,,BIBLICAL_HEBREW,2,7atah,7atah,ʔ ɐ t ɐ h,,,,false,^ 7 a t a h $,default,you
+BIBLICAL_HEBREW-3-1,,BIBLICAL_HEBREW,3,7anu,7anu,ʔ ɐ n u,,,,false,^ 7 a n u $,default,we
+BIBLICAL_HEBREW-3-2,,BIBLICAL_HEBREW,3,7ananu,7ananu,ʔ ɐ n ɐ n u,,,,false,^ 7 a n a n u $,default,we
+BIBLICAL_HEBREW-11-1,,BIBLICAL_HEBREW,11,7aXat,7aXat,ʔ ɐ χ ɐ t,,,,false,^ 7 a X a t $,default,one
+BIBLICAL_HEBREW-12-1,,BIBLICAL_HEBREW,12,Stayim,Stayim,ʃ t ɐ j i m,,,,false,^ S t a y i m $,default,two
+BIBLICAL_HEBREW-18-1,,BIBLICAL_HEBREW,18,7enoS,7enoS,ʔ e n o ʃ,,,,false,^ 7 e n o S $,default,person
+BIBLICAL_HEBREW-19-1,,BIBLICAL_HEBREW,19,dag,dag,d ɐ g,,,,false,^ d a g $,default,fish
+BIBLICAL_HEBREW-19-2,,BIBLICAL_HEBREW,19,dig,dig,d i g,,,,false,^ d i g $,default,fish
+BIBLICAL_HEBREW-21-1,,BIBLICAL_HEBREW,21,keleb,keleb,k e l e b,,,,false,^ k e l e b $,default,dog
+BIBLICAL_HEBREW-22-1,,BIBLICAL_HEBREW,22,ken,ken,k e n,,,,false,^ k e n $,default,louse
+BIBLICAL_HEBREW-25-1,,BIBLICAL_HEBREW,25,Xaleh,Xaleh,χ ɐ l e h,,,,false,^ X a l e h $,default,leaf
+BIBLICAL_HEBREW-28-1,,BIBLICAL_HEBREW,28,geled,geled,g e l e d,,,,false,^ g e l e d $,default,skin
+BIBLICAL_HEBREW-30-1,,BIBLICAL_HEBREW,30,dam,dam,d ɐ m,,,,false,^ d a m $,default,blood
+BIBLICAL_HEBREW-31-1,,BIBLICAL_HEBREW,31,gerem,gerem,g e r e m,,,,false,^ g e r e m $,default,bone
+BIBLICAL_HEBREW-39-1,,BIBLICAL_HEBREW,39,mlilah,mlilah,m l i l ɐ h,,,,false,^ m l i l a h $,default,ear
+BIBLICAL_HEBREW-40-1,,BIBLICAL_HEBREW,40,Xayin,Xayin,χ ɐ j i n,,,,false,^ X a y i n $,default,eye
+BIBLICAL_HEBREW-41-1,,BIBLICAL_HEBREW,41,7af,7af,ʔ ɐ f,,,,false,^ 7 a f $,default,nose
+BIBLICAL_HEBREW-43-1,,BIBLICAL_HEBREW,43,Sen,Sen,ʃ e n,,,,false,^ S e n $,default,tooth
+BIBLICAL_HEBREW-44-1,,BIBLICAL_HEBREW,44,laSon,laSon,l ɐ ʃ o n,,,,false,^ l a S o n $,default,tongue
+BIBLICAL_HEBREW-48-1,,BIBLICAL_HEBREW,48,yad,yad,j ɐ d,,,,false,^ y a d $,default,hand
+BIBLICAL_HEBREW-51-1,,BIBLICAL_HEBREW,51,dad,dad,d ɐ d,,,,false,^ d a d $,default,breast
+BIBLICAL_HEBREW-51-2,,BIBLICAL_HEBREW,51,Xadi,Xadi,χ ɐ d i,,,,false,^ X a d i $,default,breast
+BIBLICAL_HEBREW-53-1,,BIBLICAL_HEBREW,53,kabed,kabed,k ɐ b e d,,,,false,^ k a b e d $,default,liver
+BIBLICAL_HEBREW-54-1,,BIBLICAL_HEBREW,54,gama7,gama7,g ɐ m ɐ ʔ,,,,false,^ g a m a 7 $,default,drink
+BIBLICAL_HEBREW-54-2,,BIBLICAL_HEBREW,54,Sa8ah,Sa8ah,ʃ ɐ θ ɐ h,,,,false,^ S a 8 a h $,default,drink
+BIBLICAL_HEBREW-57-1,,BIBLICAL_HEBREW,57,mar7~eh,mar7~eh,m ɐ rˀ e h,,,,false,^ m a r7~ e h $,default,see
+BIBLICAL_HEBREW-58-1,,BIBLICAL_HEBREW,58,qaSab,qaSab,q ɐ ʃ ɐ b,,,,false,^ q a S a b $,default,hear
+BIBLICAL_HEBREW-61-1,,BIBLICAL_HEBREW,61,gavaX,gavaX,g ɐ v ɐ χ,,,,false,^ g a v a X $,default,die
+BIBLICAL_HEBREW-66-1,,BIBLICAL_HEBREW,66,bo7,bo7,b o ʔ,,,,false,^ b o 7 $,default,come
+BIBLICAL_HEBREW-74-1,,BIBLICAL_HEBREW,74,kokab,kokab,k o k ɐ b,,,,false,^ k o k a b $,default,star
+BIBLICAL_HEBREW-75-1,,BIBLICAL_HEBREW,75,zarzif,zarzif,z ɐ r z i f,,,,false,^ z a r z i f $,default,water
+BIBLICAL_HEBREW-77-1,,BIBLICAL_HEBREW,77,7eben,7eben,ʔ e b e n,,,,false,^ 7 e b e n $,default,stone
+BIBLICAL_HEBREW-82-1,,BIBLICAL_HEBREW,82,7eSah,7eSah,ʔ e ʃ ɐ h,,,,false,^ 7 e S a h $,default,fire
+BIBLICAL_HEBREW-85-1,,BIBLICAL_HEBREW,85,na8ib,na8ib,n ɐ θ i b,,,,false,^ n a 8 i b $,default,path
+BIBLICAL_HEBREW-85-2,,BIBLICAL_HEBREW,85,7oraX,7oraX,ʔ o r ɐ χ,,,,false,^ 7 o r a X $,default,path
+BIBLICAL_HEBREW-92-1,,BIBLICAL_HEBREW,92,XoSek,XoSek,χ o ʃ e k,,,,false,^ X o S e k $,default,night
+BIBLICAL_HEBREW-96-1,,BIBLICAL_HEBREW,96,xadaS,xadaS,x ɐ d ɐ ʃ,,,,false,^ x a d a S $,default,new
+COPTIC-1-1,,COPTIC,1,ang,ang,ɐ n g,,1948,,false,^ a n g $,default,I
+COPTIC-1-2,,COPTIC,1,anok,anok,ɐ n o k,,1948,,false,^ a n o k $,default,I
+COPTIC-11-1,,COPTIC,11,owa,owa,o w ɐ,,1948,,false,^ o w a $,default,one
+COPTIC-11-2,,COPTIC,11,ova,ova,o v ɐ,,1948,,false,^ o v a $,default,one
+COPTIC-12-1,,COPTIC,12,snav,snav,s n ɐ v,,1948,,false,^ s n a v $,default,two
+COPTIC-18-1,,COPTIC,18,rnX~e,rnX~e,r n χ e,,1948,,false,^ r nX~ e $,default,person
+COPTIC-19-1,,COPTIC,19,bore,bore,b o r e,,1948,,false,^ b o r e $,default,fish
+COPTIC-19-2,,COPTIC,19,leifi,leifi,l e i f i,,1948,,false,^ l e i f i $,default,fish
+COPTIC-21-1,,COPTIC,21,uXor,uXor,u χ o r,,1948,,false,^ u X o r $,default,dog
+COPTIC-22-1,,COPTIC,22,kakte,kakte,k ɐ k t e,,1948,,false,^ k a k t e $,default,louse
+COPTIC-22-2,,COPTIC,22,Xlom,Xlom,χ l o m,,1948,,false,^ X l o m $,default,louse
+COPTIC-23-1,,COPTIC,23,bo,bo,b o,,1948,,false,^ b o $,default,tree
+COPTIC-23-2,,COPTIC,23,kh~rouni,kh~rouni,kʰ r o u n i,,1948,,false,^ kh~ r o u n i $,default,tree
+COPTIC-25-1,,COPTIC,25,bet,bet,b e t,,1948,,false,^ b e t $,default,leaf
+COPTIC-25-2,,COPTIC,25,Sire,Sire,ʃ i r e,,1948,,false,^ S i r e $,default,leaf
+COPTIC-28-1,,COPTIC,28,anom,anom,ɐ n o m,,1948,,false,^ a n o m $,default,skin
+COPTIC-28-2,,COPTIC,28,Sab,Sab,ʃ ɐ b,,1948,,false,^ S a b $,default,skin
+COPTIC-30-1,,COPTIC,30,snof,snof,s n o f,,1948,,false,^ s n o f $,default,blood
+COPTIC-31-1,,COPTIC,31,kas,kas,k ɐ s,,1948,,false,^ k a s $,default,bone
+COPTIC-31-2,,COPTIC,31,qas,qas,q ɐ s,,1948,,false,^ q a s $,default,bone
+COPTIC-34-1,,COPTIC,34,hob,hob,h o b,,1948,,false,^ h o b $,default,horn
+COPTIC-34-2,,COPTIC,34,tap,tap,t ɐ p,,1948,,false,^ t a p $,default,horn
+COPTIC-39-1,,COPTIC,39,maSj,maSj,m ɐ ʃ dʒ,,1948,,false,^ m a S j $,default,ear
+COPTIC-39-2,,COPTIC,39,meSte,meSte,m e ʃ t e,,1948,,false,^ m e S t e $,default,ear
+COPTIC-40-1,,COPTIC,40,eier,eier,e i e r,,1948,,false,^ e i e r $,default,eye
+COPTIC-40-2,,COPTIC,40,eiat,eiat,e i ɐ t,,1948,,false,^ e i a t $,default,eye
+COPTIC-41-1,,COPTIC,41,Sa,Sa,ʃ ɐ,,1948,,false,^ S a $,default,nose
+COPTIC-41-2,,COPTIC,41,jeb,jeb,dʒ e b,,1948,,false,^ j e b $,default,nose
+COPTIC-43-1,,COPTIC,43,najX~e,najX~e,n ɐ dʒˠ e,,1948,,false,^ n a jX~ e $,default,tooth
+COPTIC-43-2,,COPTIC,43,obX~e,obX~e,o bˠ e,,1948,,false,^ o bX~ e $,default,tooth
+COPTIC-44-1,,COPTIC,44,las,las,l ɐ s,,1948,,false,^ l a s $,default,tongue
+COPTIC-47-1,,COPTIC,47,pat,pat,p ɐ t,,1948,,false,^ p a t $,default,knee
+COPTIC-47-2,,COPTIC,47,rmeie,rmeie,r m e i e,,1948,,false,^ r m e i e $,default,knee
+COPTIC-48-1,,COPTIC,48,Store,Store,ʃ t o r e,,1948,,false,^ S t o r e $,default,hand
+COPTIC-48-2,,COPTIC,48,tertori,tertori,t e r t o r i,,1948,,false,^ t e r t o r i $,default,hand
+COPTIC-51-1,,COPTIC,51,mnot,mnot,m n o t,,1948,,false,^ m n o t $,default,breast
+COPTIC-51-2,,COPTIC,51,mesth~et,mesth~et,m e s tʰ e t,,1948,,false,^ m e s th~ e t $,default,breast
+COPTIC-53-1,,COPTIC,53,uph~aji,uph~aji,u pʰ ɐ dʒ i,,1948,,false,^ u ph~ a j i $,default,liver
+COPTIC-54-1,,COPTIC,54,so,so,s o,,1948,,false,^ s o $,default,drink
+COPTIC-54-2,,COPTIC,54,Cin,Cin,tʃ i n,,1948,,false,^ C i n $,default,drink
+COPTIC-57-1,,COPTIC,57,CoSt,CoSt,tʃ o ʃ t,,1948,,false,^ C o S t $,default,see
+COPTIC-57-2,,COPTIC,57,eiorX~,eiorX~,e i o rˠ,,1948,,false,^ e i o rX~ $,default,see
+COPTIC-58-1,,COPTIC,58,sotm,sotm,s o t m,,1948,,false,^ s o t m $,default,hear
+COPTIC-61-1,,COPTIC,61,maut,maut,m ɐ u t,,1948,,false,^ m a u t $,default,die
+COPTIC-61-2,,COPTIC,61,mu,mu,m u,,1948,,false,^ m u $,default,die
+COPTIC-66-1,,COPTIC,66,ejn,ejn,e dʒ n,,1948,,false,^ e j n $,default,come
+COPTIC-66-2,,COPTIC,66,ern,ern,e r n,,1948,,false,^ e r n $,default,come
+COPTIC-72-1,,COPTIC,72,re,re,r e,,1948,,false,^ r e $,default,sun
+COPTIC-72-2,,COPTIC,72,Xei,Xei,χ e i,,1948,,false,^ X e i $,default,sun
+COPTIC-74-1,,COPTIC,74,siu,siu,s i u,,1948,,false,^ s i u $,default,star
+COPTIC-75-1,,COPTIC,75,mou,mou,m o u,,1948,,false,^ m o u $,default,water
+COPTIC-77-1,,COPTIC,77,ene,ene,e n e,,1948,,false,^ e n e $,default,stone
+COPTIC-77-2,,COPTIC,77,abrem,abrem,ɐ b r e m,,1948,,false,^ a b r e m $,default,stone
+COPTIC-82-1,,COPTIC,82,krom,krom,k r o m,,1948,,false,^ k r o m $,default,fire
+COPTIC-82-2,,COPTIC,82,sate,sate,s ɐ t e,,1948,,false,^ s a t e $,default,fire
+COPTIC-85-1,,COPTIC,85,Xie,Xie,χ i e,,1948,,false,^ X i e $,default,path
+COPTIC-85-2,,COPTIC,85,Xo,Xo,χ o,,1948,,false,^ X o $,default,path
+COPTIC-86-1,,COPTIC,86,tou,tou,t o u,,1948,,false,^ t o u $,default,mountain
+COPTIC-86-2,,COPTIC,86,tueie,tueie,t u e i e,,1948,,false,^ t u e i e $,default,mountain
+COPTIC-92-1,,COPTIC,92,uSe,uSe,u ʃ e,,1948,,false,^ u S e $,default,night
+COPTIC-92-2,,COPTIC,92,CorX~,CorX~,tʃ o rˠ,,1948,,false,^ C o rX~ $,default,night
+COPTIC-96-1,,COPTIC,96,mui,mui,m u i,,1948,,false,^ m u i $,default,new
+COPTIC-96-2,,COPTIC,96,Sai,Sai,ʃ ɐ i,,1948,,false,^ S a i $,default,new
+COPTIC-100-1,,COPTIC,100,ran,ran,r ɐ n,,1948,,false,^ r a n $,default,name
+DONGOLESE_NUBIAN-1-1,,DONGOLESE_NUBIAN,1,ai,ai,ɐ i,,2316,,false,^ a i $,default,I
+DONGOLESE_NUBIAN-2-1,,DONGOLESE_NUBIAN,2,Er,Er,a r,,2316,,false,^ E r $,default,you
+DONGOLESE_NUBIAN-3-1,,DONGOLESE_NUBIAN,3,ar,ar,ɐ r,,2316,,false,^ a r $,default,we
+DONGOLESE_NUBIAN-4-1,,DONGOLESE_NUBIAN,4,in,in,i n,,2316,,false,^ i n $,default,this
+DONGOLESE_NUBIAN-5-1,,DONGOLESE_NUBIAN,5,man,man,m ɐ n,,2316,,false,^ m a n $,default,that
+DONGOLESE_NUBIAN-6-1,,DONGOLESE_NUBIAN,6,ni,ni,n i,,2316,,false,^ n i $,default,who
+DONGOLESE_NUBIAN-7-1,,DONGOLESE_NUBIAN,7,mindE,mindE,m i n d a,,2316,,false,^ m i n d E $,default,what
+DONGOLESE_NUBIAN-8-1,,DONGOLESE_NUBIAN,8,munun,munun,m u n u n,,2316,,false,^ m u n u n $,default,not
+DONGOLESE_NUBIAN-9-1,,DONGOLESE_NUBIAN,9,malE,malE,m ɐ l a,,2316,,false,^ m a l E $,default,all
+DONGOLESE_NUBIAN-10-1,,DONGOLESE_NUBIAN,10,degri,degri,d e g r i,,2316,,false,^ d e g r i $,default,many
+DONGOLESE_NUBIAN-11-1,,DONGOLESE_NUBIAN,11,wEr,wEr,w a r,,2316,,false,^ w E r $,default,one
+DONGOLESE_NUBIAN-12-1,,DONGOLESE_NUBIAN,12,ow,ow,o w,,2316,,false,^ o w $,default,two
+DONGOLESE_NUBIAN-13-1,,DONGOLESE_NUBIAN,13,dul,dul,d u l,,2316,,false,^ d u l $,default,big
+DONGOLESE_NUBIAN-14-1,,DONGOLESE_NUBIAN,14,noso,noso,n o s o,,2316,,false,^ n o s o $,default,long
+DONGOLESE_NUBIAN-15-1,,DONGOLESE_NUBIAN,15,ki5a,ki5a,k i ɲ ɐ,,2316,,false,^ k i 5 a $,default,small
+DONGOLESE_NUBIAN-16-1,,DONGOLESE_NUBIAN,16,En,En,a n,,2316,,false,^ E n $,default,woman
+DONGOLESE_NUBIAN-17-1,,DONGOLESE_NUBIAN,17,ogij,ogij,o g i dʒ,,2316,,false,^ o g i j $,default,man
+DONGOLESE_NUBIAN-18-1,,DONGOLESE_NUBIAN,18,adEm,adEm,ɐ d a m,,2316,,false,^ a d E m $,default,person
+DONGOLESE_NUBIAN-19-1,,DONGOLESE_NUBIAN,19,karE,karE,k ɐ r a,,2316,,false,^ k a r E $,default,fish
+DONGOLESE_NUBIAN-20-1,,DONGOLESE_NUBIAN,20,kawirtE,kawirtE,k ɐ w i r t a,,2316,,false,^ k a w i r t E $,default,bird
+DONGOLESE_NUBIAN-21-1,,DONGOLESE_NUBIAN,21,wEl,wEl,w a l,,2316,,false,^ w E l $,default,dog
+DONGOLESE_NUBIAN-22-1,,DONGOLESE_NUBIAN,22,is,is,i s,,2316,,false,^ i s $,default,louse
+DONGOLESE_NUBIAN-23-1,,DONGOLESE_NUBIAN,23,gow,gow,g o w,,2316,,false,^ g o w $,default,tree
+DONGOLESE_NUBIAN-24-1,,DONGOLESE_NUBIAN,24,tEri,tEri,t a r i,,2316,,false,^ t E r i $,default,seed
+DONGOLESE_NUBIAN-25-1,,DONGOLESE_NUBIAN,25,ulug,ulug,u l u g,,2316,,false,^ u l u g $,default,leaf
+DONGOLESE_NUBIAN-26-1,,DONGOLESE_NUBIAN,26,ursE,ursE,u r s a,,2316,,false,^ u r s E $,default,root
+DONGOLESE_NUBIAN-27-1,,DONGOLESE_NUBIAN,27,kaC,kaC,k ɐ tʃ,,2316,,false,^ k a C $,default,bark
+DONGOLESE_NUBIAN-27-2,,DONGOLESE_NUBIAN,27,gabad,gabad,g ɐ b ɐ d,,2316,,false,^ g a b a d $,default,bark
+DONGOLESE_NUBIAN-28-1,,DONGOLESE_NUBIAN,28,agin,agin,ɐ g i n,,2316,,false,^ a g i n $,default,skin
+DONGOLESE_NUBIAN-29-1,,DONGOLESE_NUBIAN,29,kusu,kusu,k u s u,,2316,,false,^ k u s u $,default,flesh
+DONGOLESE_NUBIAN-30-1,,DONGOLESE_NUBIAN,30,gEu,gEu,g a u,,2316,,false,^ g E u $,default,blood
+DONGOLESE_NUBIAN-31-1,,DONGOLESE_NUBIAN,31,kihid,kihid,k i h i d,,2316,,false,^ k i h i d $,default,bone
+DONGOLESE_NUBIAN-32-1,,DONGOLESE_NUBIAN,32,wadag,wadag,w ɐ d ɐ g,,2316,,false,^ w a d a g $,default,grease
+DONGOLESE_NUBIAN-33-1,,DONGOLESE_NUBIAN,33,kumbu,kumbu,k u m b u,,2316,,false,^ k u m b u $,default,egg
+DONGOLESE_NUBIAN-34-1,,DONGOLESE_NUBIAN,34,niS,niS,n i ʃ,,2316,,false,^ n i S $,default,horn
+DONGOLESE_NUBIAN-35-1,,DONGOLESE_NUBIAN,35,Eu,Eu,a u,,2316,,false,^ E u $,default,tail
+DONGOLESE_NUBIAN-36-1,,DONGOLESE_NUBIAN,36,sibir,sibir,s i b i r,,2316,,false,^ s i b i r $,default,feather
+DONGOLESE_NUBIAN-37-1,,DONGOLESE_NUBIAN,37,dilt,dilt,d i l t,,2316,,false,^ d i l t $,default,hair
+DONGOLESE_NUBIAN-38-1,,DONGOLESE_NUBIAN,38,ur,ur,u r,,2316,,false,^ u r $,default,head
+DONGOLESE_NUBIAN-39-1,,DONGOLESE_NUBIAN,39,ulug,ulug,u l u g,,2316,,false,^ u l u g $,default,ear
+DONGOLESE_NUBIAN-40-1,,DONGOLESE_NUBIAN,40,mis,mis,m i s,,2316,,false,^ m i s $,default,eye
+DONGOLESE_NUBIAN-41-1,,DONGOLESE_NUBIAN,41,sori5,sori5,s o r i ɲ,,2316,,false,^ s o r i 5 $,default,nose
+DONGOLESE_NUBIAN-42-1,,DONGOLESE_NUBIAN,42,agil,agil,ɐ g i l,,2316,,false,^ a g i l $,default,mouth
+DONGOLESE_NUBIAN-43-1,,DONGOLESE_NUBIAN,43,nEl,nEl,n a l,,2316,,false,^ n E l $,default,tooth
+DONGOLESE_NUBIAN-44-1,,DONGOLESE_NUBIAN,44,nEd,nEd,n a d,,2316,,false,^ n E d $,default,tongue
+DONGOLESE_NUBIAN-45-1,,DONGOLESE_NUBIAN,45,sunt,sunt,s u n t,,2316,,false,^ s u n t $,default,claw
+DONGOLESE_NUBIAN-46-1,,DONGOLESE_NUBIAN,46,os,os,o s,,2316,,false,^ o s $,default,foot
+DONGOLESE_NUBIAN-47-1,,DONGOLESE_NUBIAN,47,kurt,kurt,k u r t,,2316,,false,^ k u r t $,default,knee
+DONGOLESE_NUBIAN-48-1,,DONGOLESE_NUBIAN,48,i,i,i,,2316,,false,^ i $,default,hand
+DONGOLESE_NUBIAN-49-1,,DONGOLESE_NUBIAN,49,tu,tu,t u,,2316,,false,^ t u $,default,belly
+DONGOLESE_NUBIAN-50-1,,DONGOLESE_NUBIAN,50,gumur,gumur,g u m u r,,2316,,false,^ g u m u r $,default,neck
+DONGOLESE_NUBIAN-51-1,,DONGOLESE_NUBIAN,51,Ert,Ert,a r t,,2316,,false,^ E r t $,default,breasts
+DONGOLESE_NUBIAN-52-1,,DONGOLESE_NUBIAN,52,a,a,ɐ,,2316,,false,^ a $,default,heart
+DONGOLESE_NUBIAN-53-1,,DONGOLESE_NUBIAN,53,kibdad,kibdad,k i b d ɐ d,,2316,,false,^ k i b d a d $,default,liver
+DONGOLESE_NUBIAN-54-1,,DONGOLESE_NUBIAN,54,ni,ni,n i,,2316,,false,^ n i $,default,drink
+DONGOLESE_NUBIAN-55-1,,DONGOLESE_NUBIAN,55,kal,kal,k ɐ l,,2316,,false,^ k a l $,default,eat
+DONGOLESE_NUBIAN-56-1,,DONGOLESE_NUBIAN,56,aC,aC,ɐ tʃ,,2316,,false,^ a C $,default,bite
+DONGOLESE_NUBIAN-57-1,,DONGOLESE_NUBIAN,57,nal,nal,n ɐ l,,2316,,false,^ n a l $,default,see
+DONGOLESE_NUBIAN-58-1,,DONGOLESE_NUBIAN,58,gijir,gijir,g i dʒ i r,,2316,,false,^ g i j i r $,default,hear
+DONGOLESE_NUBIAN-59-1,,DONGOLESE_NUBIAN,59,u5ur,u5ur,u ɲ u r,,2316,,false,^ u 5 u r $,default,know
+DONGOLESE_NUBIAN-60-1,,DONGOLESE_NUBIAN,60,nEr,nEr,n a r,,2316,,false,^ n E r $,default,sleep
+DONGOLESE_NUBIAN-61-1,,DONGOLESE_NUBIAN,61,di,di,d i,,2316,,false,^ d i $,default,die
+DONGOLESE_NUBIAN-62-1,,DONGOLESE_NUBIAN,62,bE,bE,b a,,2316,,false,^ b E $,default,kill
+DONGOLESE_NUBIAN-63-1,,DONGOLESE_NUBIAN,63,bow,bow,b o w,,2316,,false,^ b o w $,default,swim
+DONGOLESE_NUBIAN-64-1,,DONGOLESE_NUBIAN,64,fir,fir,f i r,,2316,,false,^ f i r $,default,fly
+DONGOLESE_NUBIAN-65-1,,DONGOLESE_NUBIAN,65,nog,nog,n o g,,2316,,false,^ n o g $,default,walk
+DONGOLESE_NUBIAN-66-1,,DONGOLESE_NUBIAN,66,ta,ta,t ɐ,,2316,,false,^ t a $,default,come
+DONGOLESE_NUBIAN-66-2,,DONGOLESE_NUBIAN,66,jubu,jubu,dʒ u b u,,2316,,false,^ j u b u $,default,come
+DONGOLESE_NUBIAN-66-3,,DONGOLESE_NUBIAN,66,bida,bida,b i d ɐ,,2316,,false,^ b i d a $,default,come
+DONGOLESE_NUBIAN-67-1,,DONGOLESE_NUBIAN,67,turb,turb,t u r b,,2316,,false,^ t u r b $,default,lie
+DONGOLESE_NUBIAN-68-1,,DONGOLESE_NUBIAN,68,tEg,tEg,t a g,,2316,,false,^ t E g $,default,sit
+DONGOLESE_NUBIAN-69-1,,DONGOLESE_NUBIAN,69,tEb,tEb,t a b,,2316,,false,^ t E b $,default,stand
+DONGOLESE_NUBIAN-70-1,,DONGOLESE_NUBIAN,70,dEn,dEn,d a n,,2316,,false,^ d E n $,default,give
+DONGOLESE_NUBIAN-70-2,,DONGOLESE_NUBIAN,70,tir,tir,t i r,,2316,,false,^ t i r $,default,give
+DONGOLESE_NUBIAN-71-1,,DONGOLESE_NUBIAN,71,E,E,a,,2316,,false,^ E $,default,say
+DONGOLESE_NUBIAN-71-2,,DONGOLESE_NUBIAN,71,wE,wE,w a,,2316,,false,^ w E $,default,say
+DONGOLESE_NUBIAN-71-3,,DONGOLESE_NUBIAN,71,an,an,ɐ n,,2316,,false,^ a n $,default,say
+DONGOLESE_NUBIAN-72-1,,DONGOLESE_NUBIAN,72,masil,masil,m ɐ s i l,,2316,,false,^ m a s i l $,default,sun
+DONGOLESE_NUBIAN-73-1,,DONGOLESE_NUBIAN,73,unat,unat,u n ɐ t,,2316,,false,^ u n a t $,default,moon
+DONGOLESE_NUBIAN-74-1,,DONGOLESE_NUBIAN,74,wis,wis,w i s,,2316,,false,^ w i s $,default,star
+DONGOLESE_NUBIAN-75-1,,DONGOLESE_NUBIAN,75,Es,Es,a s,,2316,,false,^ E s $,default,water
+DONGOLESE_NUBIAN-76-1,,DONGOLESE_NUBIAN,76,aru,aru,ɐ r u,,2316,,false,^ a r u $,default,rain
+DONGOLESE_NUBIAN-77-1,,DONGOLESE_NUBIAN,77,kulu,kulu,k u l u,,2316,,false,^ k u l u $,default,stone
+DONGOLESE_NUBIAN-78-1,,DONGOLESE_NUBIAN,78,siu,siu,s i u,,2316,,false,^ s i u $,default,sand
+DONGOLESE_NUBIAN-79-1,,DONGOLESE_NUBIAN,79,gu,gu,g u,,2316,,false,^ g u $,default,earth
+DONGOLESE_NUBIAN-80-1,,DONGOLESE_NUBIAN,80,niC,niC,n i tʃ,,2316,,false,^ n i C $,default,cloud
+DONGOLESE_NUBIAN-80-2,,DONGOLESE_NUBIAN,80,sahab,sahab,s ɐ h ɐ b,,2316,,false,^ s a h a b $,default,cloud
+DONGOLESE_NUBIAN-81-1,,DONGOLESE_NUBIAN,81,tula,tula,t u l ɐ,,2316,,false,^ t u l a $,default,smoke
+DONGOLESE_NUBIAN-82-1,,DONGOLESE_NUBIAN,82,ig,ig,i g,,2316,,false,^ i g $,default,fire
+DONGOLESE_NUBIAN-83-1,,DONGOLESE_NUBIAN,83,uburt,uburt,u b u r t,,2316,,false,^ u b u r t $,default,ash
+DONGOLESE_NUBIAN-84-1,,DONGOLESE_NUBIAN,84,jug,jug,dʒ u g,,2316,,false,^ j u g $,default,burn
+DONGOLESE_NUBIAN-84-2,,DONGOLESE_NUBIAN,84,jugur,jugur,dʒ u g u r,,2316,,false,^ j u g u r $,default,burn
+DONGOLESE_NUBIAN-85-1,,DONGOLESE_NUBIAN,85,darib,darib,d ɐ r i b,,2316,,false,^ d a r i b $,default,path
+DONGOLESE_NUBIAN-86-1,,DONGOLESE_NUBIAN,86,jEbEl,jEbEl,dʒ a b a l,,2316,,false,^ j E b E l $,default,mountain
+DONGOLESE_NUBIAN-87-1,,DONGOLESE_NUBIAN,87,gElE,gElE,g a l a,,2316,,false,^ g E l E $,default,red
+DONGOLESE_NUBIAN-88-1,,DONGOLESE_NUBIAN,88,dEsE,dEsE,d a s a,,2316,,false,^ d E s E $,default,green
+DONGOLESE_NUBIAN-89-1,,DONGOLESE_NUBIAN,89,gElindEl,gElindEl,g a l i n d a l,,2316,,false,^ g E l i n d E l $,default,yellow
+DONGOLESE_NUBIAN-90-1,,DONGOLESE_NUBIAN,90,aro,aro,ɐ r o,,2316,,false,^ a r o $,default,white
+DONGOLESE_NUBIAN-91-1,,DONGOLESE_NUBIAN,91,urumE,urumE,u r u m a,,2316,,false,^ u r u m E $,default,black
+DONGOLESE_NUBIAN-92-1,,DONGOLESE_NUBIAN,92,ugu,ugu,u g u,,2316,,false,^ u g u $,default,night
+DONGOLESE_NUBIAN-93-1,,DONGOLESE_NUBIAN,93,jugri,jugri,dʒ u g r i,,2316,,false,^ j u g r i $,default,hot
+DONGOLESE_NUBIAN-94-1,,DONGOLESE_NUBIAN,94,orofEl,orofEl,o r o f a l,,2316,,false,^ o r o f E l $,default,cold
+DONGOLESE_NUBIAN-95-1,,DONGOLESE_NUBIAN,95,jaNgibul,jaNgibul,dʒ ɐ ŋ g i b u l,,2316,,false,^ j a N g i b u l $,default,full
+DONGOLESE_NUBIAN-96-1,,DONGOLESE_NUBIAN,96,Er,Er,a r,,2316,,false,^ E r $,default,new
+DONGOLESE_NUBIAN-97-1,,DONGOLESE_NUBIAN,97,sErE,sErE,s a r a,,2316,,false,^ s E r E $,default,good
+DONGOLESE_NUBIAN-98-1,,DONGOLESE_NUBIAN,98,giridEbul,giridEbul,g i r i d a b u l,,2316,,false,^ g i r i d E b u l $,default,round
+DONGOLESE_NUBIAN-99-1,,DONGOLESE_NUBIAN,99,sowEd,sowEd,s o w a d,,2316,,false,^ s o w E d $,default,dry
+DONGOLESE_NUBIAN-100-1,,DONGOLESE_NUBIAN,100,Er,Er,a r,,2316,,false,^ E r $,default,name
+HAUSA-1-1,,HAUSA,1,ni,ni,n i,,3328,,false,^ n i $,default,I
+HAUSA-2-1,,HAUSA,2,kai,kai,k ɐ i,,3328,,false,^ k a i $,default,you
+HAUSA-2-2,,HAUSA,2,ki,ki,k i,,3328,,false,^ k i $,default,you
+HAUSA-3-1,,HAUSA,3,mu,mu,m u,,3328,,false,^ m u $,default,we
+HAUSA-3-2,,HAUSA,3,ni,ni,n i,,3328,,false,^ n i $,default,we
+HAUSA-4-1,,HAUSA,4,wannan,wannan,w ɐ n n ɐ n,,3328,,false,^ w a n n a n $,default,this
+HAUSA-5-1,,HAUSA,5,wanTan,wanTan,w ɐ n c ɐ n,,3328,,false,^ w a n T a n $,default,that
+HAUSA-6-1,,HAUSA,6,wa,wa,w ɐ,,3328,,false,^ w a $,default,who
+HAUSA-7-1,,HAUSA,7,me,me,m e,,3328,,false,^ m e $,default,what
+HAUSA-8-1,,HAUSA,8,ba ba,ba ba,b ɐ + b ɐ,,3328,,false,^ b a + b a $,default,not
+HAUSA-9-1,,HAUSA,9,duka,duka,d u k ɐ,,3328,,false,^ d u k a $,default,all
+HAUSA-10-1,,HAUSA,10,yawa,yawa,j ɐ w ɐ,,3328,,false,^ y a w a $,default,many
+HAUSA-11-1,,HAUSA,11,daya,daya,d ɐ j ɐ,,3328,,false,^ d a y a $,default,one
+HAUSA-12-1,,HAUSA,12,biyu,biyu,b i j u,,3328,,true,^ b i y u $,default,two
+HAUSA-13-1,,HAUSA,13,babba,babba,b ɐ b b ɐ,,3328,,false,^ b a b b a $,default,big
+HAUSA-14-1,,HAUSA,14,"s""awo","s""awo",sʼ ɐ w o,,3328,,false,"^ s"" a w o $",default,long
+HAUSA-14-2,,HAUSA,14,"s""ayi","s""ayi",sʼ ɐ j i,,3328,,false,"^ s"" a y i $",default,long
+HAUSA-15-1,,HAUSA,15,"k""arami","k""arami",kʼ ɐ r ɐ m i,,3328,,false,"^ k"" a r a m i $",default,small
+HAUSA-16-1,,HAUSA,16,maTe,maTe,m ɐ c e,,3328,,false,^ m a T e $,default,woman
+HAUSA-17-1,,HAUSA,17,mutum,mutum,m u t u m,,3328,,false,^ m u t u m $,default,man
+HAUSA-18-1,,HAUSA,18,mutum,mutum,m u t u m,,3328,,false,^ m u t u m $,default,person
+HAUSA-19-1,,HAUSA,19,kifi,kifi,k i f i,,3328,,false,^ k i f i $,default,fish
+HAUSA-20-1,,HAUSA,20,"s""uns""u","s""uns""u",sʼ u n sʼ u,,3328,,false,"^ s"" u n s"" u $",default,bird
+HAUSA-21-1,,HAUSA,21,kare,kare,k ɐ r e,,3328,,false,^ k a r e $,default,dog
+HAUSA-22-1,,HAUSA,22,kw~arkw~ata,kw~arkw~ata,kʷ ɐ r kʷ ɐ t ɐ,,3328,,false,^ kw~ a r kw~ a t a $,default,louse
+HAUSA-23-1,,HAUSA,23,itaTe,itaTe,i t ɐ c e,,3328,,true,^ i t a T e $,default,tree
+HAUSA-23-2,,HAUSA,23,bishiya,bishiya,b i s h i j ɐ,,3328,,false,^ b i s h i y a $,default,tree
+HAUSA-24-1,,HAUSA,24,iri,iri,i r i,,3328,,false,^ i r i $,default,seed
+HAUSA-25-1,,HAUSA,25,ganye,ganye,g ɐ n j e,,3328,,false,^ g a n y e $,default,leaf
+HAUSA-26-1,,HAUSA,26,saiwa,saiwa,s ɐ i w ɐ,,3328,,false,^ s a i w a $,default,root
+HAUSA-27-1,,HAUSA,27,"b""awo","b""awo",b’ ɐ w o,,3328,,false,"^ b"" a w o $",default,bark
+HAUSA-28-1,,HAUSA,28,fata,fata,f ɐ t ɐ,,3328,,false,^ f a t a $,default,skin
+HAUSA-29-1,,HAUSA,29,"s""oka","s""oka",sʼ o k ɐ,,3328,,false,"^ s"" o k a $",default,flesh
+HAUSA-30-1,,HAUSA,30,jini,jini,dʒ i n i,,3328,,false,^ j i n i $,default,blood
+HAUSA-31-1,,HAUSA,31,"k""ashi","k""ashi",kʼ ɐ s h i,,3328,,false,"^ k"" a s h i $",default,bone
+HAUSA-32-1,,HAUSA,32,"maik""o","maik""o",m ɐ i kʼ o,,3328,,false,"^ m a i k"" o $",default,grease
+HAUSA-33-1,,HAUSA,33,"k""w~ai","k""w~ai",kʼʷ ɐ i,,3328,,false,"^ k""w~ a i $",default,egg
+HAUSA-34-1,,HAUSA,34,"k""aho","k""aho",kʼ ɐ h o,,3328,,false,"^ k"" a h o $",default,horn
+HAUSA-35-1,,HAUSA,35,"wus""iya","wus""iya",w u sʼ i j ɐ,,3328,,false,"^ w u s"" i y a $",default,tail
+HAUSA-35-2,,HAUSA,35,jela,jela,dʒ e l ɐ,,3328,,false,^ j e l a $,default,tail
+HAUSA-36-1,,HAUSA,36,gashi,gashi,g ɐ s h i,,3328,,false,^ g a s h i $,default,feather
+HAUSA-36-2,,HAUSA,36,gasu,gasu,g ɐ s u,,3328,,false,^ g a s u $,default,feather
+HAUSA-37-1,,HAUSA,37,gashi,gashi,g ɐ s h i,,3328,,false,^ g a s h i $,default,hair
+HAUSA-37-2,,HAUSA,37,gasu,gasu,g ɐ s u,,3328,,false,^ g a s u $,default,hair
+HAUSA-38-1,,HAUSA,38,kai,kai,k ɐ i,,3328,,false,^ k a i $,default,head
+HAUSA-39-1,,HAUSA,39,kunne,kunne,k u n n e,,3328,,false,^ k u n n e $,default,ear
+HAUSA-40-1,,HAUSA,40,ido,ido,i d o,,3328,,false,^ i d o $,default,eye
+HAUSA-41-1,,HAUSA,41,hanTi,hanTi,h ɐ n c i,,3328,,false,^ h a n T i $,default,nose
+HAUSA-42-1,,HAUSA,42,baki,baki,b ɐ k i,,3328,,false,^ b a k i $,default,mouth
+HAUSA-43-1,,HAUSA,43,"hak""ori","hak""ori",h ɐ kʼ o r i,,3328,,false,"^ h a k"" o r i $",default,tooth
+HAUSA-44-1,,HAUSA,44,harshe,harshe,h ɐ r s h e,,3328,,false,^ h a r s h e $,default,tongue
+HAUSA-45-1,,HAUSA,45,"k""ambori","k""ambori",kʼ ɐ m b o r i,,3328,,false,"^ k"" a m b o r i $",default,claw
+HAUSA-45-2,,HAUSA,45,akaifa,akaifa,ɐ k ɐ i f ɐ,,3328,,false,^ a k a i f a $,default,claw
+HAUSA-46-1,,HAUSA,46,"k""afa","k""afa",kʼ ɐ f ɐ,,3328,,false,"^ k"" a f a $",default,foot
+HAUSA-46-2,,HAUSA,46,sau,sau,s ɐ u,,3328,,false,^ s a u $,default,foot
+HAUSA-47-1,,HAUSA,47,gw~iwa,gw~iwa,gʷ i w ɐ,,3328,,false,^ gw~ i w a $,default,knee
+HAUSA-48-1,,HAUSA,48,hannu,hannu,h ɐ n n u,,3328,,false,^ h a n n u $,default,hand
+HAUSA-49-1,,HAUSA,49,Tiki,Tiki,c i k i,,3328,,false,^ T i k i $,default,belly
+HAUSA-50-1,,HAUSA,50,wuya,wuya,w u j ɐ,,3328,,false,^ w u y a $,default,neck
+HAUSA-51-1,,HAUSA,51,nono,nono,n o n o,,3328,,false,^ n o n o $,default,breast
+HAUSA-51-2,,HAUSA,51,mama,mama,m ɐ m ɐ,,3328,,false,^ m a m a $,default,breast
+HAUSA-52-1,,HAUSA,52,zuTiya,zuTiya,z u c i j ɐ,,3328,,false,^ z u T i y a $,default,heart
+HAUSA-53-1,,HAUSA,53,hanta,hanta,h ɐ n t ɐ,,3328,,false,^ h a n t a $,default,liver
+HAUSA-54-1,,HAUSA,54,sha,sha,s h ɐ,,3328,,false,^ s h a $,default,drink
+HAUSA-55-1,,HAUSA,55,Ti,Ti,c i,,3328,,false,^ T i $,default,eat
+HAUSA-56-1,,HAUSA,56,Tiza,Tiza,c i z ɐ,,3328,,false,^ T i z a $,default,bite
+HAUSA-56-2,,HAUSA,56,Tije,Tije,c i dʒ e,,3328,,false,^ T i j e $,default,bite
+HAUSA-57-1,,HAUSA,57,gani,gani,g ɐ n i,,3328,,false,^ g a n i $,default,see
+HAUSA-58-1,,HAUSA,58,ji,ji,dʒ i,,3328,,false,^ j i $,default,hear
+HAUSA-59-1,,HAUSA,59,sani,sani,s ɐ n i,,3328,,false,^ s a n i $,default,know
+HAUSA-60-1,,HAUSA,60,yi barTi,yi barTi,j i + b ɐ r c i,,3328,,false,^ y i + b a r T i $,default,sleep
+HAUSA-61-1,,HAUSA,61,muti,muti,m u t i,,3328,,false,^ m u t i $,default,die
+HAUSA-62-1,,HAUSA,62,kashe,kashe,k ɐ s h e,,3328,,false,^ k a s h e $,default,kill
+HAUSA-63-1,,HAUSA,63,yi iyo,yi iyo,j i + i j o,,3328,,false,^ y i + i y o $,default,swim
+HAUSA-63-2,,HAUSA,63,"yi nink""aya","yi nink""aya",j i + n i n kʼ ɐ j ɐ,,3328,,false,"^ y i + n i n k"" a y a $",default,swim
+HAUSA-64-1,,HAUSA,64,tashi,tashi,t ɐ s h i,,3328,,false,^ t a s h i $,default,fly
+HAUSA-65-1,,HAUSA,65,yi yawo,yi yawo,j i + j ɐ w o,,3328,,false,^ y i + y a w o $,default,walk
+HAUSA-65-2,,HAUSA,65,yi tafiya,yi tafiya,j i + t ɐ f i j ɐ,,3328,,false,^ y i + t a f i y a $,default,walk
+HAUSA-66-1,,HAUSA,66,zo,zo,z o,,3328,,false,^ z o $,default,come
+HAUSA-66-2,,HAUSA,66,taho,taho,t ɐ h o,,3328,,false,^ t a h o $,default,come
+HAUSA-67-1,,HAUSA,67,kw~anta,kw~anta,kʷ ɐ n t ɐ,,3328,,false,^ kw~ a n t a $,default,lie
+HAUSA-68-1,,HAUSA,68,zauna,zauna,z ɐ u n ɐ,,3328,,false,^ z a u n a $,default,sit
+HAUSA-69-1,,HAUSA,69,"s""aya","s""aya",sʼ ɐ j ɐ,,3328,,false,"^ s"" a y a $",default,stand
+HAUSA-70-1,,HAUSA,70,ba,ba,b ɐ,,3328,,false,^ b a $,default,give
+HAUSA-70-2,,HAUSA,70,bai wa,bai wa,b ɐ i + w ɐ,,3328,,false,^ b a i + w a $,default,give
+HAUSA-71-1,,HAUSA,71,Te,Te,c e,,3328,,false,^ T e $,default,say
+HAUSA-71-2,,HAUSA,71,furta,furta,f u r t ɐ,,3328,,false,^ f u r t a $,default,say
+HAUSA-72-1,,HAUSA,72,rana,rana,r ɐ n ɐ,,3328,,false,^ r a n a $,default,sun
+HAUSA-73-1,,HAUSA,73,wata,wata,w ɐ t ɐ,,3328,,false,^ w a t a $,default,moon
+HAUSA-74-1,,HAUSA,74,tauraro,tauraro,t ɐ u r ɐ r o,,3328,,false,^ t a u r a r o $,default,star
+HAUSA-75-1,,HAUSA,75,ruwa,ruwa,r u w ɐ,,3328,,false,^ r u w a $,default,water
+HAUSA-76-1,,HAUSA,76,ruwa,ruwa,r u w ɐ,,3328,,false,^ r u w a $,default,rain
+HAUSA-77-1,,HAUSA,77,"dus""e","dus""e",d u sʼ e,,3328,,false,"^ d u s"" e $",default,stone
+HAUSA-78-1,,HAUSA,78,yashi,yashi,j ɐ s h i,,3328,,false,^ y a s h i $,default,sand
+HAUSA-79-1,,HAUSA,79,"k""asa","k""asa",kʼ ɐ s ɐ,,3328,,false,"^ k"" a s a $",default,earth
+HAUSA-80-1,,HAUSA,80,gajimare,gajimare,g ɐ dʒ i m ɐ r e,,3328,,false,^ g a j i m a r e $,default,cloud
+HAUSA-81-1,,HAUSA,81,"hayak""i","hayak""i",h ɐ j ɐ kʼ i,,3328,,false,"^ h a y a k"" i $",default,smoke
+HAUSA-82-1,,HAUSA,82,wuta,wuta,w u t ɐ,,3328,,false,^ w u t a $,default,fire
+HAUSA-83-1,,HAUSA,83,toka,toka,t o k ɐ,,3328,,false,^ t o k a $,default,ash
+HAUSA-84-1,,HAUSA,84,"k""ona","k""ona",kʼ o n ɐ,,3328,,false,"^ k"" o n a $",default,burn
+HAUSA-85-1,,HAUSA,85,hanya,hanya,h ɐ n j ɐ,,3328,,false,^ h a n y a $,default,path
+HAUSA-85-2,,HAUSA,85,turba,turba,t u r b ɐ,,3328,,false,^ t u r b a $,default,path
+HAUSA-86-1,,HAUSA,86,"dus""e","dus""e",d u sʼ e,,3328,,false,"^ d u s"" e $",default,mountain
+HAUSA-86-2,,HAUSA,86,"babban s""auni","babban s""auni",b ɐ b b ɐ n + sʼ ɐ u n i,,3328,,false,"^ b a b b a n + s"" a u n i $",default,mountain
+HAUSA-87-1,,HAUSA,87,ja,ja,dʒ ɐ,,3328,,false,^ j a $,default,red
+HAUSA-88-1,,HAUSA,88,kore,kore,k o r e,,3328,,false,^ k o r e $,default,green
+HAUSA-89-1,,HAUSA,89,rawaya,rawaya,r ɐ w ɐ j ɐ,,3328,,false,^ r a w a y a $,default,yellow
+HAUSA-90-1,,HAUSA,90,fari,fari,f ɐ r i,,3328,,false,^ f a r i $,default,white
+HAUSA-91-1,,HAUSA,91,"bak""i","bak""i",b ɐ kʼ i,,3328,,false,"^ b a k"" i $",default,black
+HAUSA-92-1,,HAUSA,92,dare,dare,d ɐ r e,,3328,,false,^ d a r e $,default,night
+HAUSA-93-1,,HAUSA,93,zafi,zafi,z ɐ f i,,3328,,false,^ z a f i $,default,hot
+HAUSA-93-2,,HAUSA,93,gumi,gumi,g u m i,,3328,,false,^ g u m i $,default,hot
+HAUSA-94-1,,HAUSA,94,sanyi,sanyi,s ɐ n j i,,3328,,false,^ s a n y i $,default,cold
+HAUSA-95-1,,HAUSA,95,Tikakke,Tikakke,c i k ɐ k k e,,3328,,false,^ T i k a k k e $,default,full
+HAUSA-96-1,,HAUSA,96,sabo,sabo,s ɐ b o,,3328,,false,^ s a b o $,default,new
+HAUSA-97-1,,HAUSA,97,kyau,kyau,k j ɐ u,,3328,,false,^ k y a u $,default,good
+HAUSA-98-1,,HAUSA,98,kewaya,kewaya,k e w ɐ j ɐ,,3328,,false,^ k e w a y a $,default,round
+HAUSA-98-2,,HAUSA,98,da7ira,da7ira,d ɐ ʔ i r ɐ,,3328,,false,^ d a 7 i r a $,default,round
+HAUSA-100-1,,HAUSA,100,suna,suna,s u n ɐ,,3328,,false,^ s u n a $,default,name
+KUNUZ_NUBIAN-1-1,,KUNUZ_NUBIAN,1,ay,ay,ɐ j,,4994,,false,^ a y $,default,I
+KUNUZ_NUBIAN-2-1,,KUNUZ_NUBIAN,2,er,er,e r,,4994,,false,^ e r $,default,you
+KUNUZ_NUBIAN-3-1,,KUNUZ_NUBIAN,3,argu,argu,ɐ r g u,,4994,,false,^ a r g u $,default,we
+KUNUZ_NUBIAN-11-1,,KUNUZ_NUBIAN,11,wer,wer,w e r,,4994,,false,^ w e r $,default,one
+KUNUZ_NUBIAN-12-1,,KUNUZ_NUBIAN,12,owi,owi,o w i,,4994,,false,^ o w i $,default,two
+KUNUZ_NUBIAN-18-1,,KUNUZ_NUBIAN,18,id,id,i d,man,4994,,false,^ i d $,default,person
+KUNUZ_NUBIAN-19-1,,KUNUZ_NUBIAN,19,kare,kare,k ɐ r e,,4994,,false,^ k a r e $,default,fish
+KUNUZ_NUBIAN-21-1,,KUNUZ_NUBIAN,21,wel,wel,w e l,,4994,,false,^ w e l $,default,dog
+KUNUZ_NUBIAN-22-1,,KUNUZ_NUBIAN,22,isi,isi,i s i,,4994,,false,^ i s i $,default,louse
+KUNUZ_NUBIAN-23-1,,KUNUZ_NUBIAN,23,itil,itil,i t i l,,4994,,false,^ i t i l $,default,tree
+KUNUZ_NUBIAN-30-1,,KUNUZ_NUBIAN,30,gew,gew,g e w,,4994,,false,^ g e w $,default,blood
+KUNUZ_NUBIAN-31-1,,KUNUZ_NUBIAN,31,kid,kid,k i d,,4994,,false,^ k i d $,default,bone
+KUNUZ_NUBIAN-39-1,,KUNUZ_NUBIAN,39,ulug,ulug,u l u g,,4994,,false,^ u l u g $,default,ear
+KUNUZ_NUBIAN-40-1,,KUNUZ_NUBIAN,40,misi,misi,m i s i,,4994,,false,^ m i s i $,default,eye
+KUNUZ_NUBIAN-41-1,,KUNUZ_NUBIAN,41,sorin,sorin,s o r i n,,4994,,false,^ s o r i n $,default,nose
+KUNUZ_NUBIAN-44-1,,KUNUZ_NUBIAN,44,ned,ned,n e d,,4994,,false,^ n e d $,default,tongue
+KUNUZ_NUBIAN-47-1,,KUNUZ_NUBIAN,47,kurti,kurti,k u r t i,,4994,,false,^ k u r t i $,default,knee
+KUNUZ_NUBIAN-48-1,,KUNUZ_NUBIAN,48,i,i,i,,4994,,false,^ i $,default,hand
+KUNUZ_NUBIAN-51-1,,KUNUZ_NUBIAN,51,erti,erti,e r t i,,4994,,false,^ e r t i $,default,breast
+KUNUZ_NUBIAN-54-1,,KUNUZ_NUBIAN,54,ni,ni,n i,,4994,,false,^ n i $,default,drink
+KUNUZ_NUBIAN-57-1,,KUNUZ_NUBIAN,57,nal,nal,n ɐ l,,4994,,false,^ n a l $,default,see
+KUNUZ_NUBIAN-58-1,,KUNUZ_NUBIAN,58,giTir,giTir,g i c i r,,4994,,false,^ g i T i r $,default,hear
+KUNUZ_NUBIAN-61-1,,KUNUZ_NUBIAN,61,di,di,d i,,4994,,false,^ d i $,default,die
+KUNUZ_NUBIAN-66-1,,KUNUZ_NUBIAN,66,ta,ta,t ɐ,,4994,,false,^ t a $,default,come
+KUNUZ_NUBIAN-72-1,,KUNUZ_NUBIAN,72,masil,masil,m ɐ s i l,,4994,,false,^ m a s i l $,default,sun
+KUNUZ_NUBIAN-74-1,,KUNUZ_NUBIAN,74,wisi,wisi,w i s i,,4994,,false,^ w i s i $,default,star
+KUNUZ_NUBIAN-75-1,,KUNUZ_NUBIAN,75,esi,esi,e s i,,4994,,false,^ e s i $,default,water
+KUNUZ_NUBIAN-77-1,,KUNUZ_NUBIAN,77,kulu,kulu,k u l u,,4994,,false,^ k u l u $,default,stone
+KUNUZ_NUBIAN-82-1,,KUNUZ_NUBIAN,82,ig,ig,i g,,4994,,false,^ i g $,default,fire
+KUNUZ_NUBIAN-85-1,,KUNUZ_NUBIAN,85,git,git,g i t,,4994,,false,^ g i t $,default,path
+KUNUZ_NUBIAN-86-1,,KUNUZ_NUBIAN,86,metar,metar,m e t ɐ r,hill,4994,,false,^ m e t a r $,default,mountain
+KUNUZ_NUBIAN-92-1,,KUNUZ_NUBIAN,92,ugu,ugu,u g u,,4994,,false,^ u g u $,default,night
+KUNUZ_NUBIAN-95-1,,KUNUZ_NUBIAN,95,ber,ber,b e r,,4994,,false,^ b e r $,default,full
+KUNUZ_NUBIAN-96-1,,KUNUZ_NUBIAN,96,er,er,e r,,4994,,false,^ e r $,default,new
+KUNUZ_NUBIAN-100-1,,KUNUZ_NUBIAN,100,eri,eri,e r i,,4994,,false,^ e r i $,default,name
+LATE_EGYPTIAN-1-1,,LATE_EGYPTIAN,1,th~i,th~i,tʰ i,,5279,,false,^ th~ i $,default,I
+LATE_EGYPTIAN-1-2,,LATE_EGYPTIAN,1,y,y,j,,5279,,false,^ y $,default,I
+LATE_EGYPTIAN-2-1,,LATE_EGYPTIAN,2,th~ekh~,th~ekh~,tʰ e kʰ,,5279,,false,^ th~ e kh~ $,default,you
+LATE_EGYPTIAN-2-2,,LATE_EGYPTIAN,2,th~e,th~e,tʰ e,,5279,,false,^ th~ e $,default,you
+LATE_EGYPTIAN-3-1,,LATE_EGYPTIAN,3,th~en,th~en,tʰ e n,,5279,,false,^ th~ e n $,default,we
+LATE_EGYPTIAN-3-2,,LATE_EGYPTIAN,3,n,n,n,,5279,,false,^ n $,default,we
+LATE_EGYPTIAN-11-1,,LATE_EGYPTIAN,11,weXe,weXe,w e χ e,,5279,,false,^ w e X e $,default,one
+LATE_EGYPTIAN-12-1,,LATE_EGYPTIAN,12,snewe,snewe,s n e w e,,5279,,false,^ s n e w e $,default,two
+LATE_EGYPTIAN-18-1,,LATE_EGYPTIAN,18,rame,rame,r ɐ m e,,5279,,false,^ r a m e $,default,person
+LATE_EGYPTIAN-19-1,,LATE_EGYPTIAN,19,rim,rim,r i m,,5279,,false,^ r i m $,default,fish
+LATE_EGYPTIAN-21-1,,LATE_EGYPTIAN,21,Ch~esem,Ch~esem,tʃʰ e s e m,,5279,,false,^ Ch~ e s e m $,default,dog
+LATE_EGYPTIAN-23-1,,LATE_EGYPTIAN,23,Sun,Sun,ʃ u n,,5279,,false,^ S u n $,default,tree
+LATE_EGYPTIAN-25-1,,LATE_EGYPTIAN,25,kw~iXe,kw~iXe,kʷ i χ e,,5279,,false,^ kw~ i X e $,default,leaf
+LATE_EGYPTIAN-25-2,,LATE_EGYPTIAN,25,qX~iXe,qX~iXe,qχ i χ e,,5279,,false,^ qX~ i X e $,default,leaf
+LATE_EGYPTIAN-28-1,,LATE_EGYPTIAN,28,anam,anam,ɐ n ɐ m,,5279,,false,^ a n a m $,default,skin
+LATE_EGYPTIAN-30-1,,LATE_EGYPTIAN,30,snaf,snaf,s n ɐ f,,5279,,false,^ s n a f $,default,blood
+LATE_EGYPTIAN-31-1,,LATE_EGYPTIAN,31,kw~is,kw~is,kʷ i s,,5279,,false,^ kw~ i s $,default,bone
+LATE_EGYPTIAN-31-2,,LATE_EGYPTIAN,31,qX~is,qX~is,qχ i s,,5279,,false,^ qX~ i s $,default,bone
+LATE_EGYPTIAN-39-1,,LATE_EGYPTIAN,39,mesCeX,mesCeX,m e s tʃ e χ,,5279,,false,^ m e s C e X $,default,ear
+LATE_EGYPTIAN-40-1,,LATE_EGYPTIAN,40,yire,yire,j i r e,,5279,,false,^ y i r e $,default,eye
+LATE_EGYPTIAN-41-1,,LATE_EGYPTIAN,41,fenet,fenet,f e n e t,,5279,,false,^ f e n e t $,default,nose
+LATE_EGYPTIAN-43-1,,LATE_EGYPTIAN,43,abX,abX,ɐ b χ,,5279,,false,^ a b X $,default,tooth
+LATE_EGYPTIAN-44-1,,LATE_EGYPTIAN,44,lis,lis,l i s,,5279,,false,^ l i s $,default,tongue
+LATE_EGYPTIAN-48-1,,LATE_EGYPTIAN,48,tare,tare,t ɐ r e,,5279,,false,^ t a r e $,default,hand
+LATE_EGYPTIAN-53-1,,LATE_EGYPTIAN,53,meuse,meuse,m e u s e,,5279,,false,^ m e u s e $,default,liver
+LATE_EGYPTIAN-54-1,,LATE_EGYPTIAN,54,sa,sa,s ɐ,,5279,,false,^ s a $,default,drink
+LATE_EGYPTIAN-57-1,,LATE_EGYPTIAN,57,ph~are,ph~are,pʰ ɐ r e,,5279,,false,^ ph~ a r e $,default,see
+LATE_EGYPTIAN-57-2,,LATE_EGYPTIAN,57,neu,neu,n e u,,5279,,false,^ n e u $,default,see
+LATE_EGYPTIAN-58-1,,LATE_EGYPTIAN,58,satm,satm,s ɐ t m,,5279,,false,^ s a t m $,default,hear
+LATE_EGYPTIAN-61-1,,LATE_EGYPTIAN,61,mau,mau,m ɐ u,,5279,,false,^ m a u $,default,die
+LATE_EGYPTIAN-61-2,,LATE_EGYPTIAN,61,mauth~e,mauth~e,m ɐ u tʰ e,,5279,,false,^ m a u th~ e $,default,die
+LATE_EGYPTIAN-66-1,,LATE_EGYPTIAN,66,ewe,ewe,e w e,,5279,,false,^ e w e $,default,come
+LATE_EGYPTIAN-66-2,,LATE_EGYPTIAN,66,eth~e,eth~e,e tʰ e,,5279,,false,^ e th~ e $,default,come
+LATE_EGYPTIAN-72-1,,LATE_EGYPTIAN,72,riX,riX,r i χ,,5279,,false,^ r i X $,default,sun
+LATE_EGYPTIAN-74-1,,LATE_EGYPTIAN,74,siwe,siwe,s i w e,,5279,,false,^ s i w e $,default,star
+LATE_EGYPTIAN-75-1,,LATE_EGYPTIAN,75,mau,mau,m ɐ u,,5279,,false,^ m a u $,default,water
+LATE_EGYPTIAN-77-1,,LATE_EGYPTIAN,77,ane,ane,ɐ n e,,5279,,false,^ a n e $,default,stone
+LATE_EGYPTIAN-82-1,,LATE_EGYPTIAN,82,site,site,s i t e,,5279,,false,^ s i t e $,default,fire
+LATE_EGYPTIAN-85-1,,LATE_EGYPTIAN,85,waye,waye,w ɐ j e,,5279,,false,^ w a y e $,default,path
+LATE_EGYPTIAN-86-1,,LATE_EGYPTIAN,86,tau,tau,t ɐ u,,5279,,false,^ t a u $,default,mountain
+LATE_EGYPTIAN-92-1,,LATE_EGYPTIAN,92,garX,garX,g ɐ r χ,,5279,,false,^ g a r X $,default,night
+LATE_EGYPTIAN-95-1,,LATE_EGYPTIAN,95,maX,maX,m ɐ χ,,5279,,false,^ m a X $,default,full
+LATE_EGYPTIAN-96-1,,LATE_EGYPTIAN,96,mmaye,mmaye,m m ɐ j e,,5279,,false,^ m m a y e $,default,new
+LATE_EGYPTIAN-96-2,,LATE_EGYPTIAN,96,maye,maye,m ɐ j e,,5279,,false,^ m a y e $,default,new
+LATE_EGYPTIAN-100-1,,LATE_EGYPTIAN,100,rin,rin,r i n,,5279,,false,^ r i n $,default,name
+MEIDOB_NUBIAN-1-1,,MEIDOB_NUBIAN,1,3i,3i,ə i,,6517,,false,^ 3 i $,default,I
+MEIDOB_NUBIAN-2-1,,MEIDOB_NUBIAN,2,uNu,uNu,u ŋ u,,6517,,false,^ u N u $,default,you
+MEIDOB_NUBIAN-3-1,,MEIDOB_NUBIAN,3,aNa,aNa,ɐ ŋ ɐ,,6517,,false,^ a N a $,default,we
+MEIDOB_NUBIAN-11-1,,MEIDOB_NUBIAN,11,parTi,parTi,p ɐ r c i,,6517,,false,^ p a r T i $,default,one
+MEIDOB_NUBIAN-12-1,,MEIDOB_NUBIAN,12,3ddi,3ddi,ə d d i,,6517,,false,^ 3 d d i $,default,two
+MEIDOB_NUBIAN-18-1,,MEIDOB_NUBIAN,18,ir,ir,i r,,6517,,false,^ i r $,default,person
+MEIDOB_NUBIAN-21-1,,MEIDOB_NUBIAN,21,p3l,p3l,p ə l,,6517,,false,^ p 3 l $,default,dog
+MEIDOB_NUBIAN-22-1,,MEIDOB_NUBIAN,22,idi,idi,i d i,,6517,,false,^ i d i $,default,louse
+MEIDOB_NUBIAN-23-1,,MEIDOB_NUBIAN,23,kar,kar,k ɐ r,,6517,,false,^ k a r $,default,tree
+MEIDOB_NUBIAN-25-1,,MEIDOB_NUBIAN,25,pididi,pididi,p i d i d i,,6517,,false,^ p i d i d i $,default,leaf
+MEIDOB_NUBIAN-28-1,,MEIDOB_NUBIAN,28,adaNi,adaNi,ɐ d ɐ ŋ i,,6517,,false,^ a d a N i $,default,skin
+MEIDOB_NUBIAN-30-1,,MEIDOB_NUBIAN,30,3gg3r,3gg3r,ə g g ə r,,6517,,false,^ 3 g g 3 r $,default,blood
+MEIDOB_NUBIAN-31-1,,MEIDOB_NUBIAN,31,3di,3di,ə d i,,6517,,false,^ 3 d i $,default,bone
+MEIDOB_NUBIAN-34-1,,MEIDOB_NUBIAN,34,k3Ti,k3Ti,k ə c i,,6517,,false,^ k 3 T i $,default,horn
+MEIDOB_NUBIAN-39-1,,MEIDOB_NUBIAN,39,ulgi,ulgi,u l g i,,6517,,false,^ u l g i $,default,ear
+MEIDOB_NUBIAN-40-1,,MEIDOB_NUBIAN,40,pidi,pidi,p i d i,,6517,,false,^ p i d i $,default,eye
+MEIDOB_NUBIAN-41-1,,MEIDOB_NUBIAN,41,eseNi,eseNi,e s e ŋ i,,6517,,false,^ e s e N i $,default,nose
+MEIDOB_NUBIAN-43-1,,MEIDOB_NUBIAN,43,k3ddi,k3ddi,k ə d d i,,6517,,false,^ k 3 d d i $,default,tooth
+MEIDOB_NUBIAN-44-1,,MEIDOB_NUBIAN,44,kadaNi,kadaNi,k ɐ d ɐ ŋ i,,6517,,false,^ k a d a N i $,default,tongue
+MEIDOB_NUBIAN-47-1,,MEIDOB_NUBIAN,47,urud,urud,u r u d,,6517,,false,^ u r u d $,default,knee
+MEIDOB_NUBIAN-48-1,,MEIDOB_NUBIAN,48,3ssi,3ssi,ə s s i,,6517,,false,^ 3 s s i $,default,hand
+MEIDOB_NUBIAN-51-1,,MEIDOB_NUBIAN,51,arti,arti,ɐ r t i,,6517,,false,^ a r t i $,default,breast
+MEIDOB_NUBIAN-53-1,,MEIDOB_NUBIAN,53,temmeji,temmeji,t e m m e dʒ i,,6517,,false,^ t e m m e j i $,default,liver
+MEIDOB_NUBIAN-54-1,,MEIDOB_NUBIAN,54,ti,ti,t i,,6517,,false,^ t i $,default,drink
+MEIDOB_NUBIAN-57-1,,MEIDOB_NUBIAN,57,kodna,kodna,k o d n ɐ,,6517,,false,^ k o d n a $,default,see
+MEIDOB_NUBIAN-58-1,,MEIDOB_NUBIAN,58,3NN3,3NN3,ə ŋ ŋ ə,,6517,,false,^ 3 N N 3 $,default,hear
+MEIDOB_NUBIAN-61-1,,MEIDOB_NUBIAN,61,tit,tit,t i t,,6517,,false,^ t i t $,default,die
+MEIDOB_NUBIAN-66-1,,MEIDOB_NUBIAN,66,i,i,i,,6517,,false,^ i $,default,come
+MEIDOB_NUBIAN-72-1,,MEIDOB_NUBIAN,72,passar,passar,p ɐ s s ɐ r,,6517,,false,^ p a s s a r $,default,sun
+MEIDOB_NUBIAN-74-1,,MEIDOB_NUBIAN,74,oNedi,oNedi,o ŋ e d i,,6517,,false,^ o N e d i $,default,star
+MEIDOB_NUBIAN-75-1,,MEIDOB_NUBIAN,75,3Ti,3Ti,ə c i,,6517,,false,^ 3 T i $,default,water
+MEIDOB_NUBIAN-77-1,,MEIDOB_NUBIAN,77,ulli,ulli,u l l i,,6517,,false,^ u l l i $,default,stone
+MEIDOB_NUBIAN-82-1,,MEIDOB_NUBIAN,82,ussi,ussi,u s s i,,6517,,false,^ u s s i $,default,fire
+MEIDOB_NUBIAN-85-1,,MEIDOB_NUBIAN,85,ta,ta,t ɐ,,6517,,false,^ t a $,default,path
+MEIDOB_NUBIAN-86-1,,MEIDOB_NUBIAN,86,or,or,o r,,6517,,false,^ o r $,default,mountain
+MEIDOB_NUBIAN-92-1,,MEIDOB_NUBIAN,92,ot,ot,o t,,6517,,false,^ o t $,default,night
+MEIDOB_NUBIAN-95-1,,MEIDOB_NUBIAN,95,katare,katare,k ɐ t ɐ r e,,6517,,false,^ k a t a r e $,default,full
+MEIDOB_NUBIAN-100-1,,MEIDOB_NUBIAN,100,3ri,3ri,ə r i,,6517,,false,^ 3 r i $,default,name
+MIDDLE_EGYPTIAN-1-1,,MIDDLE_EGYPTIAN,1,wy,wy,w j,,6646,,false,^ w y $,default,I
+MIDDLE_EGYPTIAN-1-2,,MIDDLE_EGYPTIAN,1,ynk,ynk,j n k,,6646,,false,^ y n k $,default,I
+MIDDLE_EGYPTIAN-2-1,,MIDDLE_EGYPTIAN,2,Cw,Cw,tʃ w,,6646,,false,^ C w $,default,you
+MIDDLE_EGYPTIAN-2-2,,MIDDLE_EGYPTIAN,2,ntk,ntk,n t k,,6646,,false,^ n t k $,default,you
+MIDDLE_EGYPTIAN-3-1,,MIDDLE_EGYPTIAN,3,n,n,n,,6646,,false,^ n $,default,we
+MIDDLE_EGYPTIAN-3-2,,MIDDLE_EGYPTIAN,3,ynn,ynn,j n n,,6646,,false,^ y n n $,default,we
+MIDDLE_EGYPTIAN-11-1,,MIDDLE_EGYPTIAN,11,wX,wX,w χ,,6646,,false,^ w X $,default,one
+MIDDLE_EGYPTIAN-18-1,,MIDDLE_EGYPTIAN,18,s,s,s,,6646,,false,^ s $,default,person
+MIDDLE_EGYPTIAN-18-2,,MIDDLE_EGYPTIAN,18,wXb,wXb,w χ b,,6646,,false,^ w X b $,default,person
+MIDDLE_EGYPTIAN-19-1,,MIDDLE_EGYPTIAN,19,rm,rm,r m,,6646,,false,^ r m $,default,fish
+MIDDLE_EGYPTIAN-19-2,,MIDDLE_EGYPTIAN,19,gr,gr,g r,,6646,,false,^ g r $,default,fish
+MIDDLE_EGYPTIAN-21-1,,MIDDLE_EGYPTIAN,21,Csm,Csm,tʃ s m,,6646,,false,^ C s m $,default,dog
+MIDDLE_EGYPTIAN-21-2,,MIDDLE_EGYPTIAN,21,yw,yw,j w,,6646,,false,^ y w $,default,dog
+MIDDLE_EGYPTIAN-22-1,,MIDDLE_EGYPTIAN,22,ktt,ktt,k t t,,6646,,false,^ k t t $,default,louse
+MIDDLE_EGYPTIAN-23-1,,MIDDLE_EGYPTIAN,23,nht,nht,n h t,,6646,,false,^ n h t $,default,tree
+MIDDLE_EGYPTIAN-25-1,,MIDDLE_EGYPTIAN,25,g7bt,g7bt,g ʔ b t,,6646,,false,^ g 7 b t $,default,leaf
+MIDDLE_EGYPTIAN-28-1,,MIDDLE_EGYPTIAN,28,ynm,ynm,j n m,,6646,,false,^ y n m $,default,skin
+MIDDLE_EGYPTIAN-28-2,,MIDDLE_EGYPTIAN,28,ym,ym,j m,,6646,,false,^ y m $,default,skin
+MIDDLE_EGYPTIAN-30-1,,MIDDLE_EGYPTIAN,30,snf,snf,s n f,,6646,,false,^ s n f $,default,blood
+MIDDLE_EGYPTIAN-31-1,,MIDDLE_EGYPTIAN,31,qs,qs,q s,,6646,,false,^ q s $,default,bone
+MIDDLE_EGYPTIAN-31-2,,MIDDLE_EGYPTIAN,31,Xj,Xj,χ dʒ,,6646,,false,^ X j $,default,bone
+MIDDLE_EGYPTIAN-34-1,,MIDDLE_EGYPTIAN,34,Xb,Xb,χ b,,6646,,false,^ X b $,default,horn
+MIDDLE_EGYPTIAN-39-1,,MIDDLE_EGYPTIAN,39,ydn,ydn,j d n,,6646,,false,^ y d n $,default,ear
+MIDDLE_EGYPTIAN-39-2,,MIDDLE_EGYPTIAN,39,msjr,msjr,m s dʒ r,,6646,,false,^ m s j r $,default,ear
+MIDDLE_EGYPTIAN-40-1,,MIDDLE_EGYPTIAN,40,yrt,yrt,j r t,,6646,,false,^ y r t $,default,eye
+MIDDLE_EGYPTIAN-41-1,,MIDDLE_EGYPTIAN,41,fnd,fnd,f n d,,6646,,false,^ f n d $,default,nose
+MIDDLE_EGYPTIAN-41-2,,MIDDLE_EGYPTIAN,41,fnj,fnj,f n dʒ,,6646,,false,^ f n j $,default,nose
+MIDDLE_EGYPTIAN-43-1,,MIDDLE_EGYPTIAN,43,njXt,njXt,n dʒ χ t,,6646,,false,^ n j X t $,default,tooth
+MIDDLE_EGYPTIAN-43-2,,MIDDLE_EGYPTIAN,43,ybX,ybX,j b χ,,6646,,false,^ y b X $,default,tooth
+MIDDLE_EGYPTIAN-44-1,,MIDDLE_EGYPTIAN,44,ns,ns,n s,,6646,,false,^ n s $,default,tongue
+MIDDLE_EGYPTIAN-44-2,,MIDDLE_EGYPTIAN,44,snw,snw,s n w,,6646,,false,^ s n w $,default,tongue
+MIDDLE_EGYPTIAN-47-1,,MIDDLE_EGYPTIAN,47,pd,pd,p d,,6646,,false,^ p d $,default,knee
+MIDDLE_EGYPTIAN-47-2,,MIDDLE_EGYPTIAN,47,p7j,p7j,p ʔ dʒ,,6646,,false,^ p 7 j $,default,knee
+MIDDLE_EGYPTIAN-48-1,,MIDDLE_EGYPTIAN,48,jrt,jrt,dʒ r t,,6646,,false,^ j r t $,default,hand
+MIDDLE_EGYPTIAN-48-2,,MIDDLE_EGYPTIAN,48,j7t,j7t,dʒ ʔ t,,6646,,false,^ j 7 t $,default,hand
+MIDDLE_EGYPTIAN-51-1,,MIDDLE_EGYPTIAN,51,mnd,mnd,m n d,,6646,,false,^ m n d $,default,breast
+MIDDLE_EGYPTIAN-51-2,,MIDDLE_EGYPTIAN,51,mnj,mnj,m n dʒ,,6646,,false,^ m n j $,default,breast
+MIDDLE_EGYPTIAN-53-1,,MIDDLE_EGYPTIAN,53,myst,myst,m j s t,,6646,,false,^ m y s t $,default,liver
+MIDDLE_EGYPTIAN-53-2,,MIDDLE_EGYPTIAN,53,myzt,myzt,m j z t,,6646,,false,^ m y z t $,default,liver
+MIDDLE_EGYPTIAN-54-1,,MIDDLE_EGYPTIAN,54,nwX,nwX,n w χ,,6646,,false,^ n w X $,default,drink
+MIDDLE_EGYPTIAN-54-2,,MIDDLE_EGYPTIAN,54,zwr,zwr,z w r,,6646,,false,^ z w r $,default,drink
+MIDDLE_EGYPTIAN-57-1,,MIDDLE_EGYPTIAN,57,m77,m77,m ʔ ʔ,,6646,,false,^ m 7 7 $,default,see
+MIDDLE_EGYPTIAN-57-2,,MIDDLE_EGYPTIAN,57,dgy,dgy,d g j,,6646,,false,^ d g y $,default,see
+MIDDLE_EGYPTIAN-58-1,,MIDDLE_EGYPTIAN,58,sjm,sjm,s dʒ m,,6646,,false,^ s j m $,default,hear
+MIDDLE_EGYPTIAN-58-2,,MIDDLE_EGYPTIAN,58,Xj,Xj,χ dʒ,,6646,,false,^ X j $,default,hear
+MIDDLE_EGYPTIAN-61-1,,MIDDLE_EGYPTIAN,61,mt,mt,m t,,6646,,false,^ m t $,default,die
+MIDDLE_EGYPTIAN-61-2,,MIDDLE_EGYPTIAN,61,xpy,xpy,x p j,,6646,,false,^ x p y $,default,die
+MIDDLE_EGYPTIAN-66-1,,MIDDLE_EGYPTIAN,66,yy,yy,j j,,6646,,false,^ y y $,default,come
+MIDDLE_EGYPTIAN-66-2,,MIDDLE_EGYPTIAN,66,w7y,w7y,w ʔ j,,6646,,false,^ w 7 y $,default,come
+MIDDLE_EGYPTIAN-72-1,,MIDDLE_EGYPTIAN,72,rX,rX,r χ,,6646,,false,^ r X $,default,sun
+MIDDLE_EGYPTIAN-74-1,,MIDDLE_EGYPTIAN,74,sb7,sb7,s b ʔ,,6646,,false,^ s b 7 $,default,star
+MIDDLE_EGYPTIAN-74-2,,MIDDLE_EGYPTIAN,74,gnXt,gnXt,g n χ t,,6646,,false,^ g n X t $,default,star
+MIDDLE_EGYPTIAN-75-1,,MIDDLE_EGYPTIAN,75,mw,mw,m w,,6646,,false,^ m w $,default,water
+MIDDLE_EGYPTIAN-75-2,,MIDDLE_EGYPTIAN,75,stf,stf,s t f,,6646,,false,^ s t f $,default,water
+MIDDLE_EGYPTIAN-77-1,,MIDDLE_EGYPTIAN,77,ynr,ynr,j n r,,6646,,false,^ y n r $,default,stone
+MIDDLE_EGYPTIAN-77-2,,MIDDLE_EGYPTIAN,77,Xr,Xr,χ r,,6646,,false,^ X r $,default,stone
+MIDDLE_EGYPTIAN-82-1,,MIDDLE_EGYPTIAN,82,xt,xt,x t,,6646,,false,^ x t $,default,fire
+MIDDLE_EGYPTIAN-82-2,,MIDDLE_EGYPTIAN,82,ns,ns,n s,,6646,,false,^ n s $,default,fire
+MIDDLE_EGYPTIAN-85-1,,MIDDLE_EGYPTIAN,85,wj7t,wj7t,w dʒ ʔ t,,6646,,false,^ w j 7 t $,default,path
+MIDDLE_EGYPTIAN-85-2,,MIDDLE_EGYPTIAN,85,myt,myt,m j t,,6646,,false,^ m y t $,default,path
+MIDDLE_EGYPTIAN-86-1,,MIDDLE_EGYPTIAN,86,jw,jw,dʒ w,,6646,,false,^ j w $,default,mountain
+MIDDLE_EGYPTIAN-86-2,,MIDDLE_EGYPTIAN,86,mn,mn,m n,,6646,,false,^ m n $,default,mountain
+MIDDLE_EGYPTIAN-92-1,,MIDDLE_EGYPTIAN,92,grX,grX,g r χ,,6646,,false,^ g r X $,default,night
+MIDDLE_EGYPTIAN-92-2,,MIDDLE_EGYPTIAN,92,wx,wx,w x,,6646,,false,^ w x $,default,night
+MIDDLE_EGYPTIAN-95-1,,MIDDLE_EGYPTIAN,95,mX,mX,m χ,,6646,,false,^ m X $,default,full
+MIDDLE_EGYPTIAN-96-1,,MIDDLE_EGYPTIAN,96,m7wy,m7wy,m ʔ w j,,6646,,false,^ m 7 w y $,default,new
+MIDDLE_EGYPTIAN-100-1,,MIDDLE_EGYPTIAN,100,rn,rn,r n,,6646,,false,^ r n $,default,name
+NARA-1-1,,NARA,1,ag,ag,ɐ g,,7288,,false,^ a g $,default,I
+NARA-2-1,,NARA,2,iNa,iNa,i ŋ ɐ,,7288,,false,^ i N a $,default,you
+NARA-3-1,,NARA,3,aga,aga,ɐ g ɐ,,7288,,false,^ a g a $,default,we
+NARA-4-1,,NARA,4,yi,yi,j i,,7288,,false,^ y i $,default,this
+NARA-5-1,,NARA,5,te,te,t e,from Bender 1968,7288,,false,^ t e $,default,that
+NARA-6-1,,NARA,6,nanan,nanan,n ɐ n ɐ n,,7288,,false,^ n a n a n $,default,who
+NARA-7-1,,NARA,7,ndanan,ndanan,n d ɐ n ɐ n,,7288,,false,^ n d a n a n $,default,what
+NARA-8-1,,NARA,8,ka,ka,k ɐ,,7288,,false,^ k a $,default,not
+NARA-8-2,,NARA,8,ma,ma,m ɐ,,7288,,false,^ m a $,default,not
+NARA-9-1,,NARA,9,gEdid,gEdid,g a d i d,,7288,,false,^ g E d i d $,default,all
+NARA-10-1,,NARA,10,musak,musak,m u s ɐ k,,7288,,false,^ m u s a k $,default,many
+NARA-11-1,,NARA,11,doku,doku,d o k u,,7288,,false,^ d o k u $,default,one
+NARA-12-1,,NARA,12,Eriga,Eriga,a r i g ɐ,,7288,,false,^ E r i g a $,default,two
+NARA-13-1,,NARA,13,dub,dub,d u b,,7288,,false,^ d u b $,default,big
+NARA-14-1,,NARA,14,Nir,Nir,ŋ i r,,7288,,false,^ N i r $,default,long
+NARA-15-1,,NARA,15,Sin,Sin,ʃ i n,,7288,,false,^ S i n $,default,small
+NARA-16-1,,NARA,16,anEn,anEn,ɐ n a n,,7288,,false,^ a n E n $,default,woman
+NARA-17-1,,NARA,17,ku,ku,k u,,7288,,false,^ k u $,default,man
+NARA-18-1,,NARA,18,ku,ku,k u,,7288,,false,^ k u $,default,person
+NARA-19-1,,NARA,19,asa,asa,ɐ s ɐ,,7288,,false,^ a s a $,default,fish
+NARA-20-1,,NARA,20,kErba,kErba,k a r b ɐ,,7288,,false,^ k E r b a $,default,bird
+NARA-21-1,,NARA,21,wEs,wEs,w a s,,7288,,false,^ w E s $,default,dog
+NARA-22-1,,NARA,22,Siti,Siti,ʃ i t i,,7288,,false,^ S i t i $,default,louse
+NARA-23-1,,NARA,23,kEl,kEl,k a l,,7288,,false,^ k E l $,default,tree
+NARA-24-1,,NARA,24,terab,terab,t e r ɐ b,,7288,,false,^ t e r a b $,default,seed
+NARA-25-1,,NARA,25,tifini,tifini,t i f i n i,,7288,,false,^ t i f i n i $,default,leaf
+NARA-26-1,,NARA,26,tErba,tErba,t a r b ɐ,,7288,,false,^ t E r b a $,default,root
+NARA-27-1,,NARA,27,kErEf,kErEf,k a r a f,,7288,,false,^ k E r E f $,default,bark
+NARA-28-1,,NARA,28,hadi,hadi,h ɐ d i,,7288,,false,^ h a d i $,default,skin
+NARA-29-1,,NARA,29,noti,noti,n o t i,,7288,,false,^ n o t i $,default,flesh
+NARA-30-1,,NARA,30,kito,kito,k i t o,,7288,,false,^ k i t o $,default,blood
+NARA-31-1,,NARA,31,kEti,kEti,k a t i,,7288,,false,^ k E t i $,default,bone
+NARA-31-2,,NARA,31,kEtin,kEtin,k a t i n,,7288,,false,^ k E t i n $,default,bone
+NARA-32-1,,NARA,32,kasa,kasa,k ɐ s ɐ,,7288,,false,^ k a s a $,default,grease
+NARA-33-1,,NARA,33,wari,wari,w ɐ r i,,7288,,false,^ w a r i $,default,egg
+NARA-34-1,,NARA,34,keli,keli,k e l i,,7288,,false,^ k e l i $,default,horn
+NARA-35-1,,NARA,35,tawa,tawa,t ɐ w ɐ,,7288,,false,^ t a w a $,default,tail
+NARA-36-1,,NARA,36,sEbi,sEbi,s a b i,from Bender 1968,7288,,false,^ s E b i $,default,feather
+NARA-37-1,,NARA,37,sEbi,sEbi,s a b i,,7288,,false,^ s E b i $,default,hair
+NARA-38-1,,NARA,38,kEla,kEla,k a l ɐ,,7288,,false,^ k E l a $,default,head
+NARA-39-1,,NARA,39,tus,tus,t u s,,7288,,false,^ t u s $,default,ear
+NARA-40-1,,NARA,40,no,no,n o,,7288,,false,^ n o $,default,eye
+NARA-41-1,,NARA,41,dEmo,dEmo,d a m o,,7288,,false,^ d E m o $,default,nose
+NARA-42-1,,NARA,42,awlo,awlo,ɐ w l o,,7288,,false,^ a w l o $,default,mouth
+NARA-43-1,,NARA,43,nihi,nihi,n i h i,,7288,,false,^ n i h i $,default,tooth
+NARA-44-1,,NARA,44,hage,hage,h ɐ g e,,7288,,false,^ h a g e $,default,tongue
+NARA-45-1,,NARA,45,Sokna,Sokna,ʃ o k n ɐ,,7288,,false,^ S o k n a $,default,claw
+NARA-46-1,,NARA,46,Sokna,Sokna,ʃ o k n ɐ,,7288,,false,^ S o k n a $,default,foot
+NARA-47-1,,NARA,47,gumbe,gumbe,g u m b e,from Reinisch 1874,7288,,false,^ g u m b e $,default,knee
+NARA-48-1,,NARA,48,at,at,ɐ t,,7288,,false,^ a t $,default,hand
+NARA-49-1,,NARA,49,tawa,tawa,t ɐ w ɐ,,7288,,false,^ t a w a $,default,belly
+NARA-50-1,,NARA,50,habe,habe,h ɐ b e,,7288,,false,^ h a b e $,default,neck
+NARA-51-1,,NARA,51,kina,kina,k i n ɐ,,7288,,false,^ k i n a $,default,breast
+NARA-52-1,,NARA,52,Esma,Esma,a s m ɐ,,7288,,false,^ E s m a $,default,heart
+NARA-53-1,,NARA,53,tile,tile,t i l e,,7288,,false,^ t i l e $,default,liver
+NARA-54-1,,NARA,54,li,li,l i,,7288,,false,^ l i $,default,drink
+NARA-55-1,,NARA,55,kElo,kElo,k a l o,,7288,,false,^ k E l o $,default,eat
+NARA-56-1,,NARA,56,dEs,dEs,d a s,,7288,,false,^ d E s $,default,bite
+NARA-57-1,,NARA,57,lE,lE,l a,,7288,,false,^ l E $,default,see
+NARA-58-1,,NARA,58,EsElo,EsElo,a s a l o,,7288,,false,^ E s E l o $,default,hear
+NARA-59-1,,NARA,59,3say,3say,ə s ɐ j,,7288,,false,^ 3 s a y $,default,know
+NARA-60-1,,NARA,60,notEy,notEy,n o t a j,,7288,,false,^ n o t E y $,default,sleep
+NARA-61-1,,NARA,61,di,di,d i,,7288,,false,^ d i $,default,die
+NARA-62-1,,NARA,62,si,si,s i,,7288,,false,^ s i $,default,kill
+NARA-63-1,,NARA,63,buNE,buNE,b u ŋ a,,7288,,false,^ b u N E $,default,swim
+NARA-65-1,,NARA,65,garuhn,garuhn,g ɐ r u h n,from Bender 1968,7288,,false,^ g a r u h n $,default,walk
+NARA-66-1,,NARA,66,wo,wo,w o,,7288,,false,^ w o $,default,come
+NARA-67-1,,NARA,67,t3p,t3p,t ə p,from Bender 1968,7288,,false,^ t 3 p $,default,lie
+NARA-68-1,,NARA,68,ta,ta,t ɐ,,7288,,false,^ t a $,default,sit
+NARA-69-1,,NARA,69,doley,doley,d o l e j,,7288,,false,^ d o l e y $,default,stand
+NARA-70-1,,NARA,70,ni,ni,n i,,7288,,false,^ n i $,default,give
+NARA-71-1,,NARA,71,walay,walay,w ɐ l ɐ j,,7288,,false,^ w a l a y $,default,say
+NARA-72-1,,NARA,72,kos,kos,k o s,,7288,,false,^ k o s $,default,sun
+NARA-73-1,,NARA,73,feta,feta,f e t ɐ,,7288,,false,^ f e t a $,default,moon
+NARA-74-1,,NARA,74,wini,wini,w i n i,,7288,,false,^ w i n i $,default,star
+NARA-75-1,,NARA,75,mb~a,mb~a,ⁿb ɐ,,7288,,false,^ mb~ a $,default,water
+NARA-76-1,,NARA,76,hala,hala,h ɐ l ɐ,,7288,,false,^ h a l a $,default,rain
+NARA-77-1,,NARA,77,tana,tana,t ɐ n ɐ,,7288,,false,^ t a n a $,default,stone
+NARA-78-1,,NARA,78,sase,sase,s ɐ s e,,7288,,false,^ s a s e $,default,sand
+NARA-79-1,,NARA,79,log,log,l o g,from Bender 1968,7288,,false,^ l o g $,default,earth
+NARA-80-1,,NARA,80,jim,jim,dʒ i m,,7288,,false,^ j i m $,default,cloud
+NARA-81-1,,NARA,81,asuro,asuro,ɐ s u r o,,7288,,false,^ a s u r o $,default,smoke
+NARA-82-1,,NARA,82,Sita,Sita,ʃ i t ɐ,,7288,,false,^ S i t a $,default,fire
+NARA-83-1,,NARA,83,hibid,hibid,h i b i d,,7288,,false,^ h i b i d $,default,ash
+NARA-84-1,,NARA,84,kElay,kElay,k a l ɐ j,,7288,,false,^ k E l a y $,default,burn
+NARA-85-1,,NARA,85,kita,kita,k i t ɐ,,7288,,false,^ k i t a $,default,path
+NARA-86-1,,NARA,86,kofa,kofa,k o f ɐ,,7288,,false,^ k o f a $,default,mountain
+NARA-87-1,,NARA,87,Sol,Sol,ʃ o l,,7288,,false,^ S o l $,default,red
+NARA-88-1,,NARA,88,CilmaN,CilmaN,tʃ i l m ɐ ŋ,from Bender 1968,7288,,false,^ C i l m a N $,default,green
+NARA-89-1,,NARA,89,kurkum,kurkum,k u r k u m,from Bender 1968,7288,,false,^ k u r k u m $,default,yellow
+NARA-90-1,,NARA,90,ErEn,ErEn,a r a n,,7288,,false,^ E r E n $,default,white
+NARA-91-1,,NARA,91,sur,sur,s u r,,7288,,false,^ s u r $,default,black
+NARA-92-1,,NARA,92,kiS3ne,kiS3ne,k i ʃ ə n e,,7288,,false,^ k i S 3 n e $,default,night
+NARA-92-2,,NARA,92,kiS7~ne,kiS7~ne,k i ʃˀ n e,,7288,,false,^ k i S7~ n e $,default,night
+NARA-93-1,,NARA,93,dawu,dawu,d ɐ w u,,7288,,false,^ d a w u $,default,hot
+NARA-94-1,,NARA,94,kEli,kEli,k a l i,,7288,,false,^ k E l i $,default,cold
+NARA-95-1,,NARA,95,ebeSi,ebeSi,e b e ʃ i,from Reinisch 1874,7288,,false,^ e b e S i $,default,full
+NARA-96-1,,NARA,96,wEr,wEr,w a r,,7288,,false,^ w E r $,default,new
+NARA-97-1,,NARA,97,hagi,hagi,h ɐ g i,,7288,,false,^ h a g i $,default,good
+NARA-98-1,,NARA,98,hue,hue,h u e,from Reinisch 1874,7288,,false,^ h u e $,default,round
+NARA-99-1,,NARA,99,dise,dise,d i s e,,7288,,false,^ d i s e $,default,dry
+NARA-100-1,,NARA,100,ada,ada,ɐ d ɐ,,7288,,false,^ a d a $,default,name
+NOBIIN-1-1,,NOBIIN,1,ay,ay,ɐ j,,7653,,false,^ a y $,default,I
+NOBIIN-2-1,,NOBIIN,2,ir,ir,i r,,7653,,false,^ i r $,default,you
+NOBIIN-3-1,,NOBIIN,3,u,u,u,,7653,,false,^ u $,default,we
+NOBIIN-11-1,,NOBIIN,11,we,we,w e,,7653,,false,^ w e $,default,one
+NOBIIN-12-1,,NOBIIN,12,uwo,uwo,u w o,,7653,,false,^ u w o $,default,two
+NOBIIN-18-1,,NOBIIN,18,adem,adem,ɐ d e m,,7653,,true,^ a d e m $,default,person
+NOBIIN-19-1,,NOBIIN,19,agisi,agisi,ɐ g i s i,,7653,,false,^ a g i s i $,default,fish
+NOBIIN-19-2,,NOBIIN,19,angisi,angisi,ɐ n g i s i,,7653,,false,^ a n g i s i $,default,fish
+NOBIIN-21-1,,NOBIIN,21,mug,mug,m u g,,7653,,false,^ m u g $,default,dog
+NOBIIN-28-1,,NOBIIN,28,nawa,nawa,n ɐ w ɐ,,7653,,false,^ n a w a $,default,skin
+NOBIIN-30-1,,NOBIIN,30,dis,dis,d i s,,7653,,false,^ d i s $,default,blood
+NOBIIN-31-1,,NOBIIN,31,gisir,gisir,g i s i r,,7653,,false,^ g i s i r $,default,bone
+NOBIIN-34-1,,NOBIIN,34,niSi,niSi,n i ʃ i,,7653,,false,^ n i S i $,default,horn
+NOBIIN-39-1,,NOBIIN,39,uki,uki,u k i,,7653,,false,^ u k i $,default,ear
+NOBIIN-40-1,,NOBIIN,40,ma5,ma5,m ɐ ɲ,,7653,,false,^ m a 5 $,default,eye
+NOBIIN-41-1,,NOBIIN,41,soriN,soriN,s o r i ŋ,,7653,,false,^ s o r i N $,default,nose
+NOBIIN-43-1,,NOBIIN,43,nid,nid,n i d,,7653,,false,^ n i d $,default,tooth
+NOBIIN-44-1,,NOBIIN,44,nar,nar,n ɐ r,,7653,,false,^ n a r $,default,tongue
+NOBIIN-47-1,,NOBIIN,47,kurti,kurti,k u r t i,,7653,,false,^ k u r t i $,default,knee
+NOBIIN-47-2,,NOBIIN,47,oyunkurti,oyunkurti,o j u n k u r t i,,7653,,false,^ o y u n k u r t i $,default,knee
+NOBIIN-48-1,,NOBIIN,48,edi,edi,e d i,,7653,,false,^ e d i $,default,hand
+NOBIIN-51-1,,NOBIIN,51,dugusi,dugusi,d u g u s i,,7653,,false,^ d u g u s i $,default,breast
+NOBIIN-57-1,,NOBIIN,57,nel,nel,n e l,,7653,,false,^ n e l $,default,see
+NOBIIN-58-1,,NOBIIN,58,uker,uker,u k e r,,7653,,false,^ u k e r $,default,hear
+NOBIIN-61-1,,NOBIIN,61,dil,dil,d i l,,7653,,false,^ d i l $,default,die
+NOBIIN-66-1,,NOBIIN,66,kil,kil,k i l,,7653,,false,^ k i l $,default,come
+NOBIIN-72-1,,NOBIIN,72,maSa,maSa,m ɐ ʃ ɐ,,7653,,false,^ m a S a $,default,sun
+NOBIIN-74-1,,NOBIIN,74,wi5i,wi5i,w i ɲ i,,7653,,false,^ w i 5 i $,default,star
+NOBIIN-75-1,,NOBIIN,75,aman,aman,ɐ m ɐ n,,7653,,false,^ a m a n $,default,water
+NOBIIN-77-1,,NOBIIN,77,kid,kid,k i d,,7653,,false,^ k i d $,default,stone
+NOBIIN-82-1,,NOBIIN,82,ig,ig,i g,,7653,,false,^ i g $,default,fire
+NOBIIN-86-1,,NOBIIN,86,mule,mule,m u l e,,7653,,false,^ m u l e $,default,mountain
+NOBIIN-92-1,,NOBIIN,92,awa,awa,ɐ w ɐ,,7653,,false,^ a w a $,default,night
+NOBIIN-96-1,,NOBIIN,96,miri,miri,m i r i,,7653,,false,^ m i r i $,default,new
+NOBIIN-100-1,,NOBIIN,100,esm,esm,e s m,,7653,,false,^ e s m $,default,name
+NOBIIN-100-2,,NOBIIN,100,esim,esim,e s i m,,7653,,false,^ e s i m $,default,name
+OLD_NUBIAN-1-1,,OLD_NUBIAN,1,ai,ai,ɐ i,,7980,,false,^ a i $,default,I
+OLD_NUBIAN-2-1,,OLD_NUBIAN,2,eir,eir,e i r,,7980,,false,^ e i r $,default,you
+OLD_NUBIAN-2-2,,OLD_NUBIAN,2,id,id,i d,,7980,,false,^ i d $,default,you
+OLD_NUBIAN-3-1,,OLD_NUBIAN,3,er,er,e r,,7980,,false,^ e r $,default,we
+OLD_NUBIAN-3-2,,OLD_NUBIAN,3,u,u,u,,7980,,false,^ u $,default,we
+OLD_NUBIAN-11-1,,OLD_NUBIAN,11,uer,uer,u e r,,7980,,false,^ u e r $,default,one
+OLD_NUBIAN-11-2,,OLD_NUBIAN,11,uel,uel,u e l,,7980,,false,^ u e l $,default,one
+OLD_NUBIAN-11-3,,OLD_NUBIAN,11,wel,wel,w e l,,7980,,false,^ w e l $,default,one
+OLD_NUBIAN-12-1,,OLD_NUBIAN,12,uo,uo,u o,,7980,,false,^ u o $,default,two
+OLD_NUBIAN-12-2,,OLD_NUBIAN,12,uu,uu,u u,,7980,,false,^ u u $,default,two
+OLD_NUBIAN-12-3,,OLD_NUBIAN,12,uwo,uwo,u w o,,7980,,false,^ u w o $,default,two
+OLD_NUBIAN-18-1,,OLD_NUBIAN,18,it,it,i t,,7980,,false,^ i t $,default,person
+OLD_NUBIAN-19-1,,OLD_NUBIAN,19,uato,uato,u ɐ t o,,7980,,false,^ u a t o $,default,fish
+OLD_NUBIAN-21-1,,OLD_NUBIAN,21,mug,mug,m u g,,7980,,false,^ m u g $,default,dog
+OLD_NUBIAN-23-1,,OLD_NUBIAN,23,koir,koir,k o i r,,7980,,false,^ k o i r $,default,tree
+OLD_NUBIAN-25-1,,OLD_NUBIAN,25,ulg,ulg,u l g,,7980,,false,^ u l g $,default,leaf
+OLD_NUBIAN-25-2,,OLD_NUBIAN,25,ulug,ulug,u l u g,,7980,,false,^ u l u g $,default,leaf
+OLD_NUBIAN-30-1,,OLD_NUBIAN,30,dis,dis,d i s,,7980,,false,^ d i s $,default,blood
+OLD_NUBIAN-31-1,,OLD_NUBIAN,31,gisri,gisri,g i s r i,,7980,,false,^ g i s r i $,default,bone
+OLD_NUBIAN-31-2,,OLD_NUBIAN,31,Nisri,Nisri,ŋ i s r i,,7980,,false,^ N i s r i $,default,bone
+OLD_NUBIAN-31-3,,OLD_NUBIAN,31,kier,kier,k i e r,,7980,,false,^ k i e r $,default,bone
+OLD_NUBIAN-39-1,,OLD_NUBIAN,39,ulg,ulg,u l g,,7980,,false,^ u l g $,default,ear
+OLD_NUBIAN-39-2,,OLD_NUBIAN,39,ulug,ulug,u l u g,,7980,,false,^ u l u g $,default,ear
+OLD_NUBIAN-40-1,,OLD_NUBIAN,40,man,man,m ɐ n,,7980,,false,^ m a n $,default,eye
+OLD_NUBIAN-40-2,,OLD_NUBIAN,40,maf,maf,m ɐ f,,7980,,false,^ m a f $,default,eye
+OLD_NUBIAN-44-1,,OLD_NUBIAN,44,tame,tame,t ɐ m e,,7980,,false,^ t a m e $,default,tongue
+OLD_NUBIAN-48-1,,OLD_NUBIAN,48,i,i,i,,7980,,false,^ i $,default,hand
+OLD_NUBIAN-51-1,,OLD_NUBIAN,51,og,og,o g,,7980,,false,^ o g $,default,breast
+OLD_NUBIAN-54-1,,OLD_NUBIAN,54,sirip,sirip,s i r i p,,7980,,false,^ s i r i p $,default,drink
+OLD_NUBIAN-57-1,,OLD_NUBIAN,57,Nal,Nal,ŋ ɐ l,,7980,,false,^ N a l $,default,see
+OLD_NUBIAN-57-2,,OLD_NUBIAN,57,Nil,Nil,ŋ i l,,7980,,false,^ N i l $,default,see
+OLD_NUBIAN-58-1,,OLD_NUBIAN,58,ulg,ulg,u l g,,7980,,false,^ u l g $,default,hear
+OLD_NUBIAN-61-1,,OLD_NUBIAN,61,di,di,d i,,7980,,false,^ d i $,default,die
+OLD_NUBIAN-66-1,,OLD_NUBIAN,66,tar,tar,t ɐ r,,7980,,false,^ t a r $,default,come
+OLD_NUBIAN-66-2,,OLD_NUBIAN,66,kir,kir,k i r,,7980,,false,^ k i r $,default,come
+OLD_NUBIAN-66-3,,OLD_NUBIAN,66,do,do,d o,,7980,,false,^ d o $,default,come
+OLD_NUBIAN-66-4,,OLD_NUBIAN,66,bor,bor,b o r,,7980,,false,^ b o r $,default,come
+OLD_NUBIAN-72-1,,OLD_NUBIAN,72,maSal,maSal,m ɐ ʃ ɐ l,,7980,,false,^ m a S a l $,default,sun
+OLD_NUBIAN-74-1,,OLD_NUBIAN,74,uifj,uifj,u i f dʒ,,7980,,false,^ u i f j $,default,star
+OLD_NUBIAN-75-1,,OLD_NUBIAN,75,esi,esi,e s i,,7980,,false,^ e s i $,default,water
+OLD_NUBIAN-75-2,,OLD_NUBIAN,75,asi aman,asi aman,ɐ s i + ɐ m ɐ n,,7980,,false,^ a s i + a m a n $,default,water
+OLD_NUBIAN-75-3,,OLD_NUBIAN,75,etu,etu,e t u,,7980,,false,^ e t u $,default,water
+OLD_NUBIAN-82-1,,OLD_NUBIAN,82,ig,ig,i g,,7980,,false,^ i g $,default,fire
+OLD_NUBIAN-85-1,,OLD_NUBIAN,85,gir,gir,g i r,,7980,,false,^ g i r $,default,path
+OLD_NUBIAN-85-2,,OLD_NUBIAN,85,ket,ket,k e t,,7980,,false,^ k e t $,default,path
+OLD_NUBIAN-86-1,,OLD_NUBIAN,86,kul,kul,k u l,,7980,,false,^ k u l $,default,mountain
+OLD_NUBIAN-86-2,,OLD_NUBIAN,86,uer,uer,u e r,,7980,,false,^ u e r $,default,mountain
+OLD_NUBIAN-92-1,,OLD_NUBIAN,92,oar,oar,o ɐ r,,7980,,false,^ o a r $,default,night
+OLD_NUBIAN-92-2,,OLD_NUBIAN,92,oade,oade,o ɐ d e,,7980,,false,^ o a d e $,default,night
+OLD_NUBIAN-95-1,,OLD_NUBIAN,95,med,med,m e d,,7980,,false,^ m e d $,default,full
+OLD_NUBIAN-96-1,,OLD_NUBIAN,96,mir,mir,m i r,,7980,,false,^ m i r $,default,new
+OLD_NUBIAN-96-2,,OLD_NUBIAN,96,miri,miri,m i r i,,7980,,false,^ m i r i $,default,new
+OLD_NUBIAN-96-3,,OLD_NUBIAN,96,eru,eru,e r u,,7980,,false,^ e r u $,default,new
+OLD_NUBIAN-100-1,,OLD_NUBIAN,100,taNis,taNis,t ɐ ŋ i s,,7980,,false,^ t a N i s $,default,name
+OLD_NUBIAN-100-2,,OLD_NUBIAN,100,tans,tans,t ɐ n s,,7980,,false,^ t a n s $,default,name

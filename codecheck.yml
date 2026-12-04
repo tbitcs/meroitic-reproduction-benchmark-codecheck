@@ -1,0 +1,12 @@
+---
+version: https://codecheck.org.uk/spec/config/1.0/
+manifest:
+  - file: outputs/stage-4-2-vocabulary-results.json
+    comment: Stage 4.2 vocabulary tests of the paper (R1 Northern East Sudanic attested, R2 Afroasiatic) - statistic S, per-concept match pattern, and permutation p for each test
+  - file: outputs/stage-4-4-results.json
+    comment: Stage 4.4 held-out scores of the paper - per-candidate occurrence counts by stratum on the held-out partition, with the anchor controls
+paper:
+  title: "Reproducing a Computational Meroitic Study, Then Testing Its Corpus: A Reproduction Benchmark and Decipherment Campaign with Registered Verdicts"
+  authors:
+    - name: Tristen Kyle Pierson
+  reference: https://doi.org/10.5281/zenodo.24450095
