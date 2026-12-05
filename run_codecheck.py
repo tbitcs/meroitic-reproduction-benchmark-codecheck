@@ -58,7 +58,7 @@ vocab_out = {
         "per_concept": {str(k): v for k, v in per2.items()},
         "pass": bool(p2 < 0.01 and S2 >= 5)},
 }
-with open(os.path.join(P.OUT, "stage-4-2-vocabulary-results.json"), "w") as fh:
+with open(os.path.join(P.OUT, "stage-4-2-vocabulary-results.json"), "w", encoding="utf-8") as fh:
     json.dump(vocab_out, fh, indent=1)
 print("stage-4-2-vocabulary-results.json written:",
       "R1 S =", S1, "p =", p1, "| R2 S =", S2, "p =", p2)

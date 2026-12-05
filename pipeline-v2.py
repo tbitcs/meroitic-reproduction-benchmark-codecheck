@@ -35,7 +35,7 @@ CONCEPT_MAP={ # gold/wiktionary gloss keyword -> ASJP parameter ID
  "star":74,"stone":77,"fire":82,"night":92,"new":96,"full":95,"one":11,
  "louse":22,"breasts":51,"path":85,"mountain":86,"eat":55,"son":None,"child":None}
 def build_vocab():
-    gold=json.load(open(f"{KOV}/data/gold_lexicon.json"))
+    gold=json.load(open(f"{KOV}/data/gold_lexicon.json",encoding="utf-8"))
     vocab=[]
     for e in gold:
         if e.get("confidence") not in ("certain","probable"): continue
@@ -48,7 +48,7 @@ def build_vocab():
                                       "pages":s.get("pages")} for s in e.get("sources",[])],
                           "origin":"gold_lexicon_ccby"})
     seen={v["norm"] for v in vocab}
-    rows=list(csv.DictReader(open(f"{KOV}/data/nes/meroitic_wiktionary.tsv"),delimiter="\t"))
+    rows=list(csv.DictReader(open(f"{KOV}/data/nes/meroitic_wiktionary.tsv",encoding="utf-8"),delimiter="\t"))
     for r in rows:
         if "given name" in r["gloss"] or r["pos"]=="proper noun": continue
         nf=norm_form(r["form"])
@@ -136,7 +136,7 @@ def examples():
 mode=sys.argv[1]
 if mode=="design":
     vocab=build_vocab()
-    json.dump(vocab,open(f"{OUT}/vocab.json","w"),indent=1,ensure_ascii=False)
+    json.dump(vocab,open(f"{OUT}/vocab.json","w",encoding="utf-8"),indent=1,ensure_ascii=False)
     nes=asjp_forms(NES_LANGS); aa=asjp_forms(AA_LANGS)
     dev,held=partition()
     print("VOCAB total",len(vocab),"with concept",sum(1 for v in vocab if v["concept"]))
@@ -153,7 +153,7 @@ if mode=="design":
     print("power n(NES overlap)=",n,"alpha(S>=5,p0=.10)=",round(binom_tail(n,0.10,5),4),
           "power@p=.5",round(binom_tail(n,0.5,5),3),"power@p=.35",round(binom_tail(n,0.35,5),3))
     # anchor re-sourcing coverage
-    gold=json.load(open(f"{KOV}/data/gold_lexicon.json"))
+    gold=json.load(open(f"{KOV}/data/gold_lexicon.json",encoding="utf-8"))
     byform={norm_form(e["form"]):e for e in gold}
     for a in ["qes","bedewe","amni","ktke","qore","kdi","ste","mk","ato","wos","sorey","peseto","ant","tedxe","terike"]:
         e=byform.get(a)
@@ -202,7 +202,7 @@ def stage42():
     nes_words=[f for fs in nes.values() for (_,f) in fs]
     nes_rate,_=same_place_rate([f.lower() for f in nes_words])
     # formative leg
-    morph=json.load(open(f"{KOV}/data/gold_morphology.json"))
+    morph=json.load(open(f"{KOV}/data/gold_morphology.json",encoding="utf-8"))
     dev_tokens=collections.Counter(words)
     formatives=[]
     for m in morph:
@@ -220,7 +220,7 @@ def stage42():
     out["R1_supported"]=out["vocab_R1_attested"]["pass"]
     out["R2_supported"]=bool(out["vocab_R2_afroasiatic"]["pass"] and out["phonotactic_R2"]["pass"])
     out["verdict"]=("R1 SUPPORTED" if out["R1_supported"] else "R2 SUPPORTED" if out["R2_supported"] else "UNDECIDABLE AT THIS POWER (R3 not displaced)")
-    json.dump(out,open(f"{OUT}/stage42-results.json","w"),indent=1)
+    json.dump(out,open(f"{OUT}/stage42-results.json","w",encoding="utf-8"),indent=1)
     print(json.dumps({k:v for k,v in out.items() if k!="formative_R1_leg"},indent=1))
     print("formative pass count",form_pass)
 
@@ -265,13 +265,13 @@ def stage43():
                 "funerary_share_range":[round(max(0.0,fun-0.25),3),round(min(1.0,fun+0.25),3)],
                 "min_heldout_texts":3} if identifiable else None})
         if len(cands)>=16: break
-    json.dump(cands,open(f"{OUT}/stage43-candidates.json","w"),indent=1,ensure_ascii=False)
+    json.dump(cands,open(f"{OUT}/stage43-candidates.json","w",encoding="utf-8"),indent=1,ensure_ascii=False)
     print("candidates",len(cands),"identifiable",sum(1 for c in cands if c["identifiability"]["verdict"].startswith("IDENTIFIABLE")))
     for c in cands: print(c["form"],c["dev_occurrences"],c["route"],c["identifiability"]["verdict"])
 
 # ---------- Stage 4.4 ----------
 def stage44():
-    cands=json.load(open(f"{OUT}/stage43-candidates.json"))
+    cands=json.load(open(f"{OUT}/stage43-candidates.json",encoding="utf-8"))
     dev,held=partition()
     held_by_stratum=collections.defaultdict(list)
     for d in held: held_by_stratum[d["stratum"]].append(d)
@@ -305,7 +305,7 @@ def stage44():
         controls[stratum]=dict(cc)
     out={"candidates":results,"anchor_controls_heldout":controls,
          "heldout_texts_by_stratum":{k:len(v) for k,v in held_by_stratum.items()}}
-    json.dump(out,open(f"{OUT}/stage44-results.json","w"),indent=1,ensure_ascii=False)
+    json.dump(out,open(f"{OUT}/stage44-results.json","w",encoding="utf-8"),indent=1,ensure_ascii=False)
     print(json.dumps(out,indent=1,ensure_ascii=False)[:3000])
 
 if mode=="stage42": stage42()
